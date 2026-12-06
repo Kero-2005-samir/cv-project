@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark package, please cite the accompanying manuscript and repository."
+title: "GF-Ridge: Noise-Aware Base Selection and Symmetric Ridge-Guided Detail Filtering for Multimodal Brain Image Fusion"
+type: software
+authors:
+  - family-names: "Montaser"
+    given-names: "Mina"
+    affiliation: "Faculty of Computers and Artificial Intelligence, Hurghada University"
+  - family-names: "Samy"
+    given-names: "Pola"
+    affiliation: "Faculty of Computers and Artificial Intelligence, Hurghada University"
+  - family-names: "Samir"
+    given-names: "Kerolos"
+    affiliation: "Faculty of Computers and Artificial Intelligence, Hurghada University"
+  - family-names: "Yasser"
+    given-names: "Mohammed"
+    affiliation: "Faculty of Computers and Artificial Intelligence, Hurghada University"
+license: MIT
+keywords:
+  - multimodal medical image fusion
+  - guided image filtering
+  - ridge regression
+  - noise-aware fusion
+  - brain MRI
+  - CT-MRI fusion

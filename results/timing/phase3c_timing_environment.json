@@ -1,0 +1,14 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cases_per_dataset": 5,
+  "warmups": 2,
+  "repeats": 5,
+  "sizes": [
+    128,
+    256,
+    512
+  ],
+  "thread_count_requested": 1,
+  "description": "Fusion alone; input resampling, disk I/O, registration and metric computation excluded. Same asymmetric condition across methods; synthetic rescaling for throughput test."
+}

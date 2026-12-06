@@ -1,0 +1,839 @@
+{
+  "phase": "3A_denoise_then_fuse",
+  "version": 1,
+  "phase2_protocol_sha256": "d74023486661c556a9dfdb9d0be162766026687a85ef12464f47dcfebf6154d5",
+  "frozen_model_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "seed_base": 20261201,
+  "conditions": {
+    "ixi": [
+      {
+        "name": "clean",
+        "group": "clean",
+        "modA": [
+          "clean",
+          0.0
+        ],
+        "modB": [
+          "clean",
+          0.0
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_2pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.02
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_5pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.05
+        ],
+        "modB": [
+          "rician",
+          0.05
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_10pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.1
+        ],
+        "modB": [
+          "rician",
+          0.1
+        ],
+        "noisier": null
+      },
+      {
+        "name": "asym_rician_10_2",
+        "group": "prev_asymmetric",
+        "modA": [
+          "rician",
+          0.1
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "asym_rician_2_10",
+        "group": "prev_asymmetric",
+        "modA": [
+          "rician",
+          0.02
+        ],
+        "modB": [
+          "rician",
+          0.1
+        ],
+        "noisier": "B"
+      },
+      {
+        "name": "both_gaussian_4pct",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.04
+        ],
+        "modB": [
+          "gaussian",
+          0.04
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_gaussian_8pct",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.08
+        ],
+        "modB": [
+          "gaussian",
+          0.08
+        ],
+        "noisier": null
+      },
+      {
+        "name": "asym_gaussian_10_2",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.1
+        ],
+        "modB": [
+          "gaussian",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "both_rician_3pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.03
+        ],
+        "modB": [
+          "rician",
+          0.03
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_7pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.07
+        ],
+        "modB": [
+          "rician",
+          0.07
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_15pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.15
+        ],
+        "modB": [
+          "rician",
+          0.15
+        ],
+        "noisier": null
+      }
+    ],
+    "ct_mri": [
+      {
+        "name": "clean",
+        "group": "clean",
+        "modA": [
+          "clean",
+          0.0
+        ],
+        "modB": [
+          "clean",
+          0.0
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_2pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.02
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_5pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.05
+        ],
+        "modB": [
+          "rician",
+          0.05
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_10pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.1
+        ],
+        "modB": [
+          "rician",
+          0.1
+        ],
+        "noisier": null
+      },
+      {
+        "name": "asym_rician_10_2",
+        "group": "prev_asymmetric",
+        "modA": [
+          "rician",
+          0.1
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "asym_rician_2_10",
+        "group": "prev_asymmetric",
+        "modA": [
+          "rician",
+          0.02
+        ],
+        "modB": [
+          "rician",
+          0.1
+        ],
+        "noisier": "B"
+      },
+      {
+        "name": "both_gaussian_4pct",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.04
+        ],
+        "modB": [
+          "gaussian",
+          0.04
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_gaussian_8pct",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.08
+        ],
+        "modB": [
+          "gaussian",
+          0.08
+        ],
+        "noisier": null
+      },
+      {
+        "name": "asym_gaussian_10_2",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.1
+        ],
+        "modB": [
+          "gaussian",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "both_rician_3pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.03
+        ],
+        "modB": [
+          "rician",
+          0.03
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_7pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.07
+        ],
+        "modB": [
+          "rician",
+          0.07
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_15pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.15
+        ],
+        "modB": [
+          "rician",
+          0.15
+        ],
+        "noisier": null
+      },
+      {
+        "name": "ct_lowdose_mri_2pct",
+        "group": "ct_physics_noise",
+        "modA": [
+          "ct_compound",
+          {
+            "I0": 250.0,
+            "sigma_e": 0.015
+          }
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "ct_ultralow_mri_2pct",
+        "group": "ct_physics_noise",
+        "modA": [
+          "ct_compound",
+          {
+            "I0": 80.0,
+            "sigma_e": 0.025
+          }
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": "A"
+      }
+    ]
+  },
+  "methods": [
+    "Patel_original",
+    "GFF_original",
+    "A1_LV_Raw",
+    "A4_B2_GF_Gated",
+    "A5_B2_GF_Ridge",
+    "Bilateral_Patel",
+    "Bilateral_GFF",
+    "NLM_Patel",
+    "NLM_GFF"
+  ],
+  "controls": {
+    "Bilateral_Patel": [
+      "bilateral",
+      0.06,
+      "Patel"
+    ],
+    "Bilateral_GFF": [
+      "bilateral",
+      0.06,
+      "GFF"
+    ],
+    "NLM_Patel": [
+      "nlm_blind",
+      1.0,
+      "Patel"
+    ],
+    "NLM_GFF": [
+      "nlm_blind",
+      1.0,
+      "GFF"
+    ]
+  },
+  "denoiser_gate": 0.015,
+  "metrics": [
+    "qabf",
+    "nmi",
+    "ssim",
+    "ms_ssim",
+    "vif",
+    "fmi_grad",
+    "sf",
+    "entropy"
+  ],
+  "cases": {
+    "ixi": [
+      {
+        "case_id": "IXI002",
+        "uid": 2,
+        "npz_sha256": "51265c9576ac11027c231b6d20e71fdb9b7b277cb3dfbe4d697633ee43edfe76",
+        "checkpoint_sha256": "513da4a048a3f4fdee1163187a5a4d1728d66456a2302bafe0bc67df2f21ee9e"
+      },
+      {
+        "case_id": "IXI012",
+        "uid": 12,
+        "npz_sha256": "fae8541af767a96aaaa1c4bd07a13df7d373eccd40947811353bf5e30d28a83d",
+        "checkpoint_sha256": "0f6b11f2f6296139bf32f7f6aac2b03f1630e65bfef09ba47dc5035105d50bcf"
+      },
+      {
+        "case_id": "IXI013",
+        "uid": 13,
+        "npz_sha256": "3356a3c8bebb78fb92f49d1a394fbc098fd6bbdba0ce05dc48a1be36a9038d53",
+        "checkpoint_sha256": "0710ede88da8c49e10765e9247835d794b32435775138a893e7badd35ffe773d"
+      },
+      {
+        "case_id": "IXI014",
+        "uid": 14,
+        "npz_sha256": "dda5d09f32a97d4ce38d2bcbce6e13a0c08986cef9b4c5a1a1da8769838f1c5c",
+        "checkpoint_sha256": "54c57e4747734debdd9d0bde2897782ef7457677d20180e1acab6b80d2b6be86"
+      },
+      {
+        "case_id": "IXI015",
+        "uid": 15,
+        "npz_sha256": "c0b321deb07515e4bdf97e7f3228f0c0e6e9e675ef41baa6a4c75c04086cd99d",
+        "checkpoint_sha256": "0fe62fa692efefd33fc80632d6dc75c8439d2828b7c08e77ee9bfe0626f4baf9"
+      },
+      {
+        "case_id": "IXI016",
+        "uid": 16,
+        "npz_sha256": "282bc9e6801fe1c7b5620c5d75705eecb43d707981876947ae2db7c6356430b1",
+        "checkpoint_sha256": "1a1c3616ddcf7fcdd92961dfe72dab42b401d2ed7e9204951e650b331d2594d0"
+      },
+      {
+        "case_id": "IXI017",
+        "uid": 17,
+        "npz_sha256": "d0b0f3923ee0183dd119d50434e7f2284c4385678b6f472d54faf91feb60ec11",
+        "checkpoint_sha256": "51158ca8bd081822a1543b84756141a8797f736272104c18c410ee0e37c17431"
+      },
+      {
+        "case_id": "IXI019",
+        "uid": 19,
+        "npz_sha256": "b6697c5c1e8c5b65cee5825a4ce22d7e67af58429f5284b6405ce85cba1a2a62",
+        "checkpoint_sha256": "7850328b8391f4bb07775dd48a00a78d8b11a5a88da40d4d450f0f3578210ed7"
+      },
+      {
+        "case_id": "IXI020",
+        "uid": 20,
+        "npz_sha256": "cfacf38463050eab3c612739216dcd3d4a8b826b9728f7ccb6af6a0355b076d0",
+        "checkpoint_sha256": "c6a9a4ab730c0d8b66cf8adfac46a88b836c406930d9ed07f8468e47c2b02493"
+      },
+      {
+        "case_id": "IXI021",
+        "uid": 21,
+        "npz_sha256": "b8d8dba85a2f3dfc22f35d40b585a99aa0722a9c7200cfc0f2915dae25d7a7a6",
+        "checkpoint_sha256": "4521060994defcf2d2ad72864af45f00fe56e55fea1d8d2d75e9fdc7f8ee0a61"
+      },
+      {
+        "case_id": "IXI022",
+        "uid": 22,
+        "npz_sha256": "a5a12d918f5c4e16e97bed158aa5f89ca59a413ff42c11df8235a548cf7344c5",
+        "checkpoint_sha256": "80f6e2c80f4525cff89f3e4cbd44f8b5c39612f3f6b53a5bbd2b9f87da7e9ba3"
+      },
+      {
+        "case_id": "IXI023",
+        "uid": 23,
+        "npz_sha256": "c610e790d39121bd8861c1e1c9c9c8323e21e3e0445603d32cd671920622c4ff",
+        "checkpoint_sha256": "4387f89494925dfbbc4fb3f626cfa1a8fda3c105fdd7d6c4d7ba2cdb1ea3b849"
+      },
+      {
+        "case_id": "IXI024",
+        "uid": 24,
+        "npz_sha256": "49054db857b95e89d89a034312a13d666de46237fef5c9133865bc2b5970bf9f",
+        "checkpoint_sha256": "c072a249175183b57254a2a58d6117234d925ec5cbfcd979328e8b337bc39392"
+      },
+      {
+        "case_id": "IXI025",
+        "uid": 25,
+        "npz_sha256": "1c32221ef832dcb28958298a314d3efc71de46a842afc8b0b14a5a3368ac384a",
+        "checkpoint_sha256": "ffd1ff738f04e1c0ac5ec74e3a01925dd92214b95de27d828433d0eddb2466a0"
+      },
+      {
+        "case_id": "IXI026",
+        "uid": 26,
+        "npz_sha256": "917aef79ac3269d147673172e588a56a330bf4475576e5389d789e9f264812f1",
+        "checkpoint_sha256": "ad4ed2db26aab38c3c5d70a1ad7b593cb7bb1b3d45fad9c1e30f7bbba1d2d11e"
+      },
+      {
+        "case_id": "IXI027",
+        "uid": 27,
+        "npz_sha256": "c2025e4907c221765f021f0472e1e811670acd4d0730663344f5a024f19d89e3",
+        "checkpoint_sha256": "25c4bd194ef9f075dd8b38537d17d6a8e1c662fd575a4eb49c205a46c7424ea2"
+      },
+      {
+        "case_id": "IXI028",
+        "uid": 28,
+        "npz_sha256": "5a9785416b94f8203bf10ce7fdb8b0fea42adc04030776ef416d44fde1e342f1",
+        "checkpoint_sha256": "0f1480d1dcb3ba3a476ef64f20dd63724720f610032f97c71be608bc3783802a"
+      },
+      {
+        "case_id": "IXI029",
+        "uid": 29,
+        "npz_sha256": "92d9d5e30a68f2055b05f17639cf69334f806d6cf5c8fdc8206ef910d304de24",
+        "checkpoint_sha256": "b8d51b9caebe2d4dfcb8887a3b84448ba3d7f7ca4036b3583150aee4f6b0917a"
+      },
+      {
+        "case_id": "IXI030",
+        "uid": 30,
+        "npz_sha256": "c623bc5f9fd85c460ed901061e3dfdc570b86ece62e028bdba22fea15b7c608d",
+        "checkpoint_sha256": "a8d4e91a8dfa540a8a5669a35bea4842230210af95837a4ae7570021f2a22795"
+      },
+      {
+        "case_id": "IXI031",
+        "uid": 31,
+        "npz_sha256": "bb992c1c9547c949010398bf641a8125842f09144d26714d29836a3ff4475293",
+        "checkpoint_sha256": "fae810f042c2d0e97a90f7e9c3268fcf4620d2a69c87b1ffb13ca8f9f8336363"
+      },
+      {
+        "case_id": "IXI033",
+        "uid": 33,
+        "npz_sha256": "abbb7dc9238353ad280c8dbe7bf5821fa219fc3d47692b5f9c01776c61fc2115",
+        "checkpoint_sha256": "bf4c40a03e37333e701307659ed0b252f942e3c2c36d5e3941b6e513bbf60f4c"
+      },
+      {
+        "case_id": "IXI034",
+        "uid": 34,
+        "npz_sha256": "1245961a76235e561ef432a5675973e8c64b671088beb1ea2647fa255812925a",
+        "checkpoint_sha256": "67479030f0cc803047bfba5bde379ecc509c8e055fc305b7af994356d571034e"
+      },
+      {
+        "case_id": "IXI035",
+        "uid": 35,
+        "npz_sha256": "549d1e3defedf4c579f863d508b217dea881d2ed6fd60d8fd2201505c9665b88",
+        "checkpoint_sha256": "f99bc5ad0fc6ee4075a06dfdf0c5123ee8db8f5b00aa6632db85fee4c4d41d1d"
+      },
+      {
+        "case_id": "IXI036",
+        "uid": 36,
+        "npz_sha256": "bf3c8c63db8655661a9cd3312f1aa508da4818c4c9ec36c52730f87ecc569842",
+        "checkpoint_sha256": "618cbc3b57dfd4e68dfa32614cd8ca24849b234d4cdfa1814a7032ede0ebe928"
+      },
+      {
+        "case_id": "IXI037",
+        "uid": 37,
+        "npz_sha256": "5a98ae6af121081937b5b31e517853db98245622881ddd01168283a6e315536c",
+        "checkpoint_sha256": "ab149ef7d65563e84c5664159ffff8ddbd60633a5f55c5f31e39f920d4bb0314"
+      },
+      {
+        "case_id": "IXI038",
+        "uid": 38,
+        "npz_sha256": "3de97fa11584f361910a06ae7dd201e44067f1cbe83adb5c261585b05c9e1dc9",
+        "checkpoint_sha256": "c4b5359696c2f9842df85e3a1b7fe0a68b61f83f2c43296652065601a6a655f5"
+      },
+      {
+        "case_id": "IXI039",
+        "uid": 39,
+        "npz_sha256": "0fbb5d49611c1422fc3224df51b1799e34a3ff8c25ac4c26a69f8126f1cf165e",
+        "checkpoint_sha256": "d7ffbf27530779fc482faa6270ea6087ccf4450b708f4dbec9ce993364bcf5c2"
+      },
+      {
+        "case_id": "IXI040",
+        "uid": 40,
+        "npz_sha256": "8778308a89ebdbc1b06037e6403b599d2cc1a4b1d0e4a104ca6f6ff114207ed2",
+        "checkpoint_sha256": "3811f40f0235c83383afaaa760f7b18199841c17ad7dd3812cfba1c8950eb3fe"
+      },
+      {
+        "case_id": "IXI041",
+        "uid": 41,
+        "npz_sha256": "996e2a74605cc517eecbef7f6228a85c74cd7a36a3dcdff4170925fff5de6898",
+        "checkpoint_sha256": "081d2e73524a63a9151ba4287b997ff61050921f8f408415c1fd87b1ed75e010"
+      },
+      {
+        "case_id": "IXI042",
+        "uid": 42,
+        "npz_sha256": "9ef4c18e754548750ecefc8590362b17a7247e1e7663a0a9b95d1754246bce1d",
+        "checkpoint_sha256": "d84cf4c286cf5a792c24880afd09dffb9b90d20367e6b0c528dc70a166a9ded8"
+      },
+      {
+        "case_id": "IXI043",
+        "uid": 43,
+        "npz_sha256": "e1d11a5d440373a79c0f0e4faf52708b09297ffde37f4bf2ea98f45ab1ab3471",
+        "checkpoint_sha256": "fa9b50a650a0f119a76c7cdf17228ea19712df6e9d4218630e6f72cb16a3151d"
+      },
+      {
+        "case_id": "IXI044",
+        "uid": 44,
+        "npz_sha256": "703ca8bb0898de730a6ef4ea3908868adae64afa2da170f5517f63253f6da7ef",
+        "checkpoint_sha256": "eaf3e52137798c755c0b24f956ad80991efab61edcbd2bafacfa1636cf7eb294"
+      },
+      {
+        "case_id": "IXI045",
+        "uid": 45,
+        "npz_sha256": "bfe1b94fa9e51b9c920b3c387265ffc2c7f4151ee40c7e1484ca7046670915b7",
+        "checkpoint_sha256": "fe3b01a4d9de5f6a22aa9cb4daa5ff63d9549d920ad04a3917edfaf18e60138a"
+      },
+      {
+        "case_id": "IXI046",
+        "uid": 46,
+        "npz_sha256": "cd62875b0751b21a64b9ae26ffcbbc3097b9ef9c0506f7af8180723c2e0295fd",
+        "checkpoint_sha256": "918ecd81989cac9d8fd60c93fdd5f25e747051ba343c464ccf2d8d8e0da18977"
+      },
+      {
+        "case_id": "IXI048",
+        "uid": 48,
+        "npz_sha256": "0b51ab0501bca16ea23b8946d42d675b8ea18fc599c7fe8376f5a61d64efabd4",
+        "checkpoint_sha256": "e1a50d1a057a0fd231e0bd450e1d37a1bd066dff408320b576b072665b82d545"
+      }
+    ],
+    "ct_mri": [
+      {
+        "case_id": "cerebrovascular-disease__sub-01",
+        "uid": 1,
+        "npz_sha256": "411dc6d6e4231143b39f30591a1c86efe0a7e72392b36ccefb5e6276a712f744",
+        "checkpoint_sha256": "4f094db2de3623422b82f9f80cf29179abc96f0906ac6d6fc1333ecb372842e0"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-02",
+        "uid": 2,
+        "npz_sha256": "511e2252924351aa83f0dad15edee1459d8db526681e7648778bd337845973fe",
+        "checkpoint_sha256": "c5d37b6cb180e9a43ea30ce1ec38f56f39ac8d5c3e8146f31605cb56a28810cc"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-03",
+        "uid": 3,
+        "npz_sha256": "e50d65d3de454e0755c89b33d4687274e7ef092f5ef0fa2f42e6acbfea256c90",
+        "checkpoint_sha256": "be0ee9567c21bc276263492fc6c903a4332e6e65336b72962e19f78bbc91ea0b"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-04",
+        "uid": 4,
+        "npz_sha256": "1dc842e3be00adefe12123164f09d10b69b377fd8f387ea388157a711ed9583e",
+        "checkpoint_sha256": "120da1b8e7f104be72b722b7cdf312bebd44feec4ff2002fb2331cd1f17513e2"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-05",
+        "uid": 5,
+        "npz_sha256": "6877108f46fcf84a0aed25e3e95fc546419e293d0090fcfdd048f73f150a4c1b",
+        "checkpoint_sha256": "04383b2cb63c1a12ce6996d047c6d21293b480359847fcff88601db627ac3b79"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-06",
+        "uid": 6,
+        "npz_sha256": "c61748cf7a1de1c7b147e845e7e98b846588eb08e0c05b7ce8128a6cf0ec75bd",
+        "checkpoint_sha256": "eb64acb5e9002ad914812742c85440dbd7dc3f16a56e6892ae0299d77b105495"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-07",
+        "uid": 7,
+        "npz_sha256": "5a1781394780a1091074fe5a1a773bea96ba86a7238eea64cc6c79bc02dd991b",
+        "checkpoint_sha256": "7d8e82184e05faae6def91998d200c8d9082c2968fc2c10085f9e1839e6e9d70"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-08",
+        "uid": 8,
+        "npz_sha256": "7eebd89b6399f2709f4ed22bb0718ab97fda7c8c96f68737eca608399f7e64d7",
+        "checkpoint_sha256": "03d5ceee5e7d91bb1301538894fa4a27d6926e6e283fbacbc3cd629f4bb1eebc"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-09",
+        "uid": 9,
+        "npz_sha256": "17cad9a9fe4e03104afcd19e55da77280dad81723fe99afb01e4898fb597e45a",
+        "checkpoint_sha256": "465d11680ef53dcf325527604576c698090863f4e3fc413ab827774ae0b2d8bb"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-10",
+        "uid": 10,
+        "npz_sha256": "21c0598709f0e257a92490d5a4045690613bb805ace8415e34537c9288a19ceb",
+        "checkpoint_sha256": "1bdbe589b9d1b3b29e79b9ebec6d3c377a28c8abd8a74481869c4033da15c69b"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-11",
+        "uid": 11,
+        "npz_sha256": "a2c3780ccab60b38d9139f54b0b9d48f70145e70770cec391da43b4b03faaa94",
+        "checkpoint_sha256": "bea594573fae1ff193515c84ea19962f88660914ec2d031d5837863ef0fd25e7"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-12",
+        "uid": 12,
+        "npz_sha256": "abb0ea519349b5bb8562554c26b6df9d05e78f120833e17a215baa08bec46184",
+        "checkpoint_sha256": "2f53a619f7874a479cfa93bf6c086dd2f265c551f9e0bd8e2ff772f61c0acec6"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-13",
+        "uid": 13,
+        "npz_sha256": "7d4a1dff19ef22f83d3d9a20569dfae484584654cde7a2ea65812d43d70dee19",
+        "checkpoint_sha256": "0a0be443077653665ccdbdf7d5acebb85ed45a8ed0b7c50aed0ab1100a382e48"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-14",
+        "uid": 14,
+        "npz_sha256": "7f8179dde800dd2e896319f73eddc94cda710c7b3acc6215ed711035f8c51928",
+        "checkpoint_sha256": "2f4fc79bfcb989c2c43ccc634c47317e9f7d9d6eb019494545fa1aa8dc16469b"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-15",
+        "uid": 15,
+        "npz_sha256": "32db65c5a4f76fca7f68f75e21ba2af0556fa7fce1a7f1fcf723e36b2720f2e7",
+        "checkpoint_sha256": "8536bc8ddca8ef794aabca79cf71969b5a70304f66188d4d256482f6bf41e7fa"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-16",
+        "uid": 16,
+        "npz_sha256": "3e6690b1333cb3bc22f87d5ccca20bdd0662cecb27a85b22d504b53d7806b95c",
+        "checkpoint_sha256": "f07165e358bd493110b930c12f114725b9e82cfc34ebf1926636d784f5f8ffdc"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-17",
+        "uid": 17,
+        "npz_sha256": "13ac2c6956e90511535c8a08367787ad04e9eaea97c05ee45ef97660bb5164fd",
+        "checkpoint_sha256": "cac3faece51ec4fd8271298ed2330fef1480f97bf2fdc1026916abcb0a64af50"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-18",
+        "uid": 18,
+        "npz_sha256": "a5c8e15a6928c773c6cb288f0d2a4b365e6ab77f4038da9ef93c1de520a964b6",
+        "checkpoint_sha256": "b53d46030dd58128446801468dad85e1632107744515c5c97e75d7e9a5bc1820"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-19",
+        "uid": 19,
+        "npz_sha256": "b1c9cf2d321b508e0f10d0392377d5226b60db5199b74c117d1a716a6c58d129",
+        "checkpoint_sha256": "5f6f93759280585be99cd5f6002bd2f57f56234d557002783753f233f7e9d68a"
+      },
+      {
+        "case_id": "cerebrovascular-disease__sub-20",
+        "uid": 20,
+        "npz_sha256": "04bd73241e9b94bb69944907fa625acfeda96d8a6f52b5d1121dd982ca31b3d8",
+        "checkpoint_sha256": "535b52fbe48bad4c57f70a7774e7c79711fbbb0be3b407072eeeb082b84a6528"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-01",
+        "uid": 21,
+        "npz_sha256": "b56e5ddc7c22f803b23897b289ef92af523c18c238e1f0207a1c14058a62aa70",
+        "checkpoint_sha256": "7a41893e969011606d68126fb9ed8c2bb4cf700fa0aaec8a4d1da420b8437541"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-02",
+        "uid": 22,
+        "npz_sha256": "902e34d99dba17fb6e63831a3206dce2e383e296567b07a8b9c019a13f027f95",
+        "checkpoint_sha256": "e0ae132333bf505de48af0dd589e914f6fe64142a992a9532698685f673b92aa"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-03",
+        "uid": 23,
+        "npz_sha256": "e66f18ad12665bc499d651628b9471a12c6626ae501fbf5c50733ecb65f8da70",
+        "checkpoint_sha256": "1be2ff7d40fd63f8a7064daf80f971fcfca301b220341f264659551e8645dc3f"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-04",
+        "uid": 24,
+        "npz_sha256": "cca2dee95029d279a8529e4e2b6b136bd0c3e4bede17b768d5676fbdcb4dc19b",
+        "checkpoint_sha256": "4028a3edb96cbac282ea4cde34ebef9238b25118571898cead87dcbaeafb4275"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-05",
+        "uid": 25,
+        "npz_sha256": "31c5d9699c91c982c4ae97ce9db1a4ba6aa0bc5ac174798b34a2ab9446aa8378",
+        "checkpoint_sha256": "f8fb9b1b8276c2b72395c855838f684b5706d224e49769e9253a8766f6ec77aa"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-06",
+        "uid": 26,
+        "npz_sha256": "cfcd2f6b0d3a328f4f68641cec6dc539b04e64bc9b8660d675a4d1a8ba641063",
+        "checkpoint_sha256": "2aa84103e061af16f2e5837be57cf97d7c40ed2813100232ffa5bd2ea18f5914"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-07",
+        "uid": 27,
+        "npz_sha256": "5ca24a43ec7051761320067ca9a374ff48d69025bdccb447a6921878ec3a5603",
+        "checkpoint_sha256": "9cd7e53cd606fe2caea6ac542f0e791c65db0e4fd643581838670006a8aaec62"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-08",
+        "uid": 28,
+        "npz_sha256": "beb7c47a69ce107170fce755101442a7c7ce2c38764bafe0b856ee81eb2e5ab0",
+        "checkpoint_sha256": "273af9250aefd4faeda5f5c8c929edf3dbcf53d84f1ac2e650965e78ec81aca7"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-09",
+        "uid": 29,
+        "npz_sha256": "c0744f5506b32e4ce91b0a068cf9a96dd46f53a7d242faedce29ca2a00e2ebdb",
+        "checkpoint_sha256": "0957c83466509be7f5a82c5da596b79e27e93b9a2bc1c5bb4e0aacf0b6cf08c4"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-10",
+        "uid": 30,
+        "npz_sha256": "be343decf5ee29f93e1f9603605873f099d52af70f39a8039aaa4cd14dc48eda",
+        "checkpoint_sha256": "17d26dde03eda986d28a75eaa93e663f526c2dce865de599e71c61c0f1b2abfc"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-11",
+        "uid": 31,
+        "npz_sha256": "a2f16da2cbbff3d1ce75dda827042dc5212986f5d36df6714ddfac204c0074ea",
+        "checkpoint_sha256": "585b588cf10271cc8ffd1ce7f07035680e0e5001b5ca966efcfdae8c884997a1"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-12",
+        "uid": 32,
+        "npz_sha256": "4c14dd7d9e918d1b68179df9e2464328bddfae3a46be169dfdd554cc08da3d44",
+        "checkpoint_sha256": "404be1e887c90bdbd83bdb12231f4a07963c88a4e772b38a5c7b6624845661d2"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-13",
+        "uid": 33,
+        "npz_sha256": "9680514c3c833d4e874c3eca16163d5e9a8d18734cde89467cd0ae968e1795ec",
+        "checkpoint_sha256": "9c2aea206a8fb928bac8cf6ad63896c4d24400acc0f9acd7e9639df5f00fd1d8"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-14",
+        "uid": 34,
+        "npz_sha256": "9319a0fb5424bb7f041131cb7a08ae2451d8f820e045baf6f95a038585bdca91",
+        "checkpoint_sha256": "a202f38a9607cdf15f2cf860d51de5c913b565111d27fa08e01159bf84a6de95"
+      },
+      {
+        "case_id": "vestibular-schwannoma__sub-15",
+        "uid": 35,
+        "npz_sha256": "fd6ccfec6302bbbd6b1a0ff16be0450ef8108dd920906158b031a17d28e5bf67",
+        "checkpoint_sha256": "0d981c010dcf1402b91c5b73aa475a95cd5853167ba99609034bd3833bd150b3"
+      }
+    ]
+  },
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "source_hashes": {
+    "fusion.py": "bc4b08cf56feb17d401e0d37c0f588e42502fc3ee8481b26cbf994a6038cd694",
+    "phase1_6_metrics.py": "0edb8b96b6db964fe543d755f48527ccbd3a6b83cf559b7c7c46cd0530776597",
+    "phase1_6_stats.py": "5fb99e23d4095b33e4ace340121051782d962a4f45140abca2a2967ea33548e9",
+    "phase1_9_final_ablation.py": "51775a8649e00196e7272503e75a058591cd724daf08555f536f1631261e4b07",
+    "phase1_common.py": "625980abfb90fd01dd4013cd87fff4211bbe49de5c17e21d91fff370c8bc84d8",
+    "phase2_core.py": "4e56a35e671f20d62bbc714a3e1fbae3d4d6208ff14049ec13e1f895b2d72eed",
+    "phase3a.py": "85f70db2c5ad056cd742700a244ed3175f4438727a3c7c7291c8ff807a2727d5"
+  },
+  "analysis": "Post-hoc extension of Phase 2; parameters fixed before new control evaluation. No external tuning."
+}

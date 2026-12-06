@@ -1,0 +1,11 @@
+{
+  "mode": "FULL",
+  "cohorts": {
+    "ct_mri": 35,
+    "ixi": 35
+  },
+  "frozen_model_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "archive_parity": "passed",
+  "interpretation": "Follow-up analysis of previously inspected cohorts. Gate activation on unperturbed acquisitions is not a validated false-positive rate.",
+  "brats_confirmatory": "pending original data"
+}

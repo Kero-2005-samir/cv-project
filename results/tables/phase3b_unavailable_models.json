@@ -1,0 +1,14 @@
+{
+  "CGCN_Fusion_2025": {
+    "title": "CGCN-Fusion (2025)",
+    "publication": "Computers and Electrical Engineering, Vol. 124, 110359 (2025)",
+    "doi": "10.1016/j.compeleceng.2025.110359",
+    "status": "unavailable_unverified",
+    "reason": "Systematic search across GitHub, GitLab, and publication supplementary links confirmed no official public source repository or pretrained checkpoint weights have been released by the authors. Per protocol integrity rules, no architecture or weights were fabricated.",
+    "replacement_methods": [
+      "CDDFuse_MIF",
+      "EMMA"
+    ],
+    "replacement_justification": "Replaced by two peer-reviewed CVPR state-of-the-art multimodal image fusion models with complete official PyTorch architectures and SHA-verified pretrained checkpoints distributed directly inside their authors' repositories: CDDFuse (CVPR 2023, dedicated medical fusion weights CDDFuse_MIF.pth) and EMMA (CVPR 2024, equivariant self-supervised U-Fuser EMMA.pth)."
+  }
+}

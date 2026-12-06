@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-02T18:45:52.877273+00:00",
+  "python_version": "3.13.16",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 4,
+  "device_requested": "auto",
+  "torch_version": "2.11.0+cu130",
+  "cuda_available": true,
+  "cuda_version": "13.0",
+  "gpu_name": "Tesla T4",
+  "gpu_total_memory_gb": 14.562
+}

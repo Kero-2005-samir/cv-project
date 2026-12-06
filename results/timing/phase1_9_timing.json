@@ -1,0 +1,126 @@
+{
+  "warmups": 20,
+  "repeats": 120,
+  "datasets": {
+    "harvard": {
+      "shape": "256x256",
+      "sample_case": "TEST_01",
+      "end_to_end": {
+        "A0_Patel": {
+          "mean_ms": 14.179,
+          "std_ms": 1.374,
+          "median_ms": 14.35,
+          "p10_ms": 12.189,
+          "p90_ms": 15.675,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A1_LV_Raw": {
+          "mean_ms": 9.816,
+          "std_ms": 1.177,
+          "median_ms": 9.875,
+          "p10_ms": 8.295,
+          "p90_ms": 11.259,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A2_B2_Raw": {
+          "mean_ms": 11.359,
+          "std_ms": 0.843,
+          "median_ms": 11.505,
+          "p10_ms": 10.163,
+          "p90_ms": 12.254,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A3_B2_GF_Ungated": {
+          "mean_ms": 20.545,
+          "std_ms": 1.081,
+          "median_ms": 20.361,
+          "p10_ms": 19.275,
+          "p90_ms": 21.742,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A4_B2_GF_Gated": {
+          "mean_ms": 20.282,
+          "std_ms": 1.099,
+          "median_ms": 20.036,
+          "p10_ms": 19.09,
+          "p90_ms": 21.806,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A5_B2_GF_Ridge": {
+          "mean_ms": 19.824,
+          "std_ms": 1.1,
+          "median_ms": 19.55,
+          "p10_ms": 18.814,
+          "p90_ms": 21.15,
+          "warmups": 20,
+          "repeats": 120
+        }
+      }
+    },
+    "brats": {
+      "shape": "240x240",
+      "sample_case": "BRATS_206",
+      "end_to_end": {
+        "A0_Patel": {
+          "mean_ms": 8.251,
+          "std_ms": 1.28,
+          "median_ms": 8.208,
+          "p10_ms": 6.85,
+          "p90_ms": 9.653,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A1_LV_Raw": {
+          "mean_ms": 5.866,
+          "std_ms": 1.111,
+          "median_ms": 5.648,
+          "p10_ms": 4.381,
+          "p90_ms": 7.324,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A2_B2_Raw": {
+          "mean_ms": 9.654,
+          "std_ms": 5.549,
+          "median_ms": 8.491,
+          "p10_ms": 6.224,
+          "p90_ms": 11.555,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A3_B2_GF_Ungated": {
+          "mean_ms": 14.782,
+          "std_ms": 3.083,
+          "median_ms": 13.815,
+          "p10_ms": 11.68,
+          "p90_ms": 20.138,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A4_B2_GF_Gated": {
+          "mean_ms": 12.469,
+          "std_ms": 1.177,
+          "median_ms": 12.129,
+          "p10_ms": 11.188,
+          "p90_ms": 14.128,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "A5_B2_GF_Ridge": {
+          "mean_ms": 13.215,
+          "std_ms": 2.888,
+          "median_ms": 11.917,
+          "p10_ms": 11.066,
+          "p90_ms": 18.104,
+          "warmups": 20,
+          "repeats": 120
+        }
+      }
+    }
+  }
+}

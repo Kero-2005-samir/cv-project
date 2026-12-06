@@ -1,0 +1,3 @@
+case,dataset,case_id,slice_idx,roi_y0,roi_x0,roi_size,qabf_gff,qabf_swinfusion,qabf_a5_hard,qabf_na_sgf
+IXI002,ixi,IXI002,1,59,89,64,0.3879795391981041,0.469,0.5620762225033787,0.5734164519003756
+sub01,ct_mri,cerebrovascular-disease__sub-01,1,9,101,64,0.3242466098587754,0.453,0.5736720423836531,0.5233599967574901

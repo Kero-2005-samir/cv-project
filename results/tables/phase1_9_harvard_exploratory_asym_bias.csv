@@ -1,0 +1,13 @@
+method,condition,noisy_weight_mean,noisy_frac_gt_0.5,nmi_clean_src,nmi_noisy_src
+A0_Patel,CT_high,0.2371,0.2371,0.194,0.1823
+A0_Patel,MRI_high,0.2793,0.2793,0.2119,0.1738
+A1_LV_Raw,CT_high,0.7799,0.7799,0.1615,0.1937
+A1_LV_Raw,MRI_high,0.8178,0.8178,0.1877,0.1567
+A2_B2_Raw,CT_high,0.3977,0.1653,0.1917,0.197
+A2_B2_Raw,MRI_high,0.4324,0.1856,0.2316,0.1702
+A3_B2_GF_Ungated,CT_high,0.3977,0.1653,0.3278,0.2705
+A3_B2_GF_Ungated,MRI_high,0.4324,0.1856,0.3578,0.2556
+A4_B2_GF_Gated,CT_high,0.3977,0.1653,0.3304,0.2651
+A4_B2_GF_Gated,MRI_high,0.4324,0.1856,0.3591,0.2538
+A5_B2_GF_Ridge,CT_high,0.3977,0.1653,0.3421,0.2666
+A5_B2_GF_Ridge,MRI_high,0.4324,0.1856,0.3798,0.2605

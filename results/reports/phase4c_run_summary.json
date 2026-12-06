@@ -1,0 +1,27 @@
+{
+  "frozen_model_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "original_protocol_id": "62b96cae62e65bbc03691e97f417987182d23ee4232972c3a7ba185bc46261db",
+  "cohorts": {
+    "ixi": 35,
+    "ct_mri": 35
+  },
+  "source_specific_methods": [
+    "A1_LV_Raw",
+    "A4_B2_GF_Gated",
+    "A5_B2_GF_Ridge",
+    "A5_float32_matched",
+    "Bilateral_GFF",
+    "Bilateral_Patel",
+    "CDDFuse_MIF",
+    "EMMA",
+    "GFF_original",
+    "IFCNN_MAX",
+    "NLM_GFF",
+    "NLM_Patel",
+    "Patel_original",
+    "SwinFusion_Med"
+  ],
+  "missing_source_specific_methods": [],
+  "all14_pair_shift_complete": true,
+  "note": "Pair average shift is not the high-noise source-specific shift. Positive shift is association with corrupted input, not a clinical or causal noise transfer measure."
+}

@@ -1,0 +1,16 @@
+﻿test_constant_and_range (test_fusion.AlgorithmTests.test_constant_and_range) ... ok
+test_detail_independent_of_alpha (test_fusion.AlgorithmTests.test_detail_independent_of_alpha) ... ok
+test_guided_denoise_identity_and_smoothing (test_fusion.AlgorithmTests.test_guided_denoise_identity_and_smoothing) ... ok
+test_guided_symmetry_and_fast_features (test_fusion.AlgorithmTests.test_guided_symmetry_and_fast_features) ... ok
+test_identity (test_fusion.AlgorithmTests.test_identity) ... ok
+test_ifs_axioms (test_fusion.AlgorithmTests.test_ifs_axioms) ... ok
+test_modality_symmetry (test_fusion.AlgorithmTests.test_modality_symmetry) ... ok
+test_published_equations_numeric (test_fusion.AlgorithmTests.test_published_equations_numeric) ... ok
+test_qabf_prefers_preserved_edges (test_fusion.AlgorithmTests.test_qabf_prefers_preserved_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.018s
+
+OK
+
+PASS: unique cases, train/test separation, finite outputs, unique rows, frozen development IDs, seeded replay and aggregate recomputation.

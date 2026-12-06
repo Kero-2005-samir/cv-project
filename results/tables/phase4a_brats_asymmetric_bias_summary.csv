@@ -1,0 +1,15 @@
+dataset,condition,method,noisy_weight_mean,noisy_frac_gt_0.5
+brats_confirmatory,T1_high,A1_LV_Raw,0.9208178443533603,0.9208178443533603
+brats_confirmatory,T1_high,A2_B2_Raw,0.42932604283296427,0.06807717096389519
+brats_confirmatory,T1_high,A3_B2_GF_Ungated,0.42932604283296427,0.06807717096389519
+brats_confirmatory,T1_high,A4_B2_GF_Gated,0.42932604283296427,0.06807717096389519
+brats_confirmatory,T1_high,A4_gamma0,0.9208178443533603,0.9208178443533603
+brats_confirmatory,T1_high,A5_B2_GF_Ridge,0.42932604283296427,0.06807717096389519
+brats_confirmatory,T1_high,Patel_original,0.040061740842758334,0.040061740842758334
+brats_confirmatory,T2_high,A1_LV_Raw,0.8534181587149705,0.8534181587149705
+brats_confirmatory,T2_high,A2_B2_Raw,0.3895929827692975,0.03226206901589689
+brats_confirmatory,T2_high,A3_B2_GF_Ungated,0.3895929827692975,0.03226206901589689
+brats_confirmatory,T2_high,A4_B2_GF_Gated,0.3895929827692975,0.03226206901589689
+brats_confirmatory,T2_high,A4_gamma0,0.8534181587149705,0.8534181587149705
+brats_confirmatory,T2_high,A5_B2_GF_Ridge,0.3895929827692975,0.03226206901589689
+brats_confirmatory,T2_high,Patel_original,0.24247622554104797,0.24247622554104797

@@ -1,0 +1,27 @@
+{
+  "mode": "FULL",
+  "cohorts": {
+    "brats_confirmatory": 16
+  },
+  "frozen_model_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "archive_parity": "passed (rounded Phase 1.9 cohort table)",
+  "interpretation": "Post-hoc follow-up on previously inspected confirmatory subjects, not a new independent confirmatory experiment.",
+  "input_hashes": {
+    "BRATS_033": "1231fa37675a4ddb043babc699ff9fddab5d0e9368f3b0ed0f5090806b3f766b",
+    "BRATS_087": "59c84ef507e6bedbfe48a0ed6062371d0afb4a609a74205a9d7790f81ae9781c",
+    "BRATS_099": "24445b6c3c1d4159d03a6818b013488c88519afc10c799fc782602be4da34f7d",
+    "BRATS_133": "999043ce8973be15b39d44c556ee4eca165008935961a91fcfe71d2d160cf436",
+    "BRATS_187": "86b80b7d9a336a76d31281db3cc0791bd7d96c56cda2690d6bd0e295f78f521d",
+    "BRATS_199": "5129c25cac6567be25e4ae49564975c519d1b52993dc9cd92c35eb4382f05157",
+    "BRATS_230": "8a8833a67d3532428e73739b402882c049c9caaec3cc514aafc5dee0c66d4bb8",
+    "BRATS_253": "f8e66295db1286a66dc1b6591e359c4dc6855741eae123cf11f148d832bf7bf4",
+    "BRATS_284": "dd5500063b9a1cf58a6bd3ebc2c23605b4a1e5cf390e6948268aa8db491f412c",
+    "BRATS_330": "baadce757c809e354ef5579aea81eccd46dabe90ee6b20b08928aa21130bdaa9",
+    "BRATS_341": "c3ef9454defa74aa1c6aabca2532d75f5729d79f5bda0efc622e862d977470b8",
+    "BRATS_353": "0e6071df51e6b54f57ebfcd384b9f1edc8901f0361f0e9f1936b986248529793",
+    "BRATS_384": "1af0885a6745b2946939a981e66aa6ecffd6696e9cd44db475e0dae5ad89d89d",
+    "BRATS_402": "bbf8ae93a8b8609cb6d767bbbdc58eee1bc2b069ba89992101444695f430ba10",
+    "BRATS_410": "6138a31c0b959167167d3b7720a6ba8501e828f320ea04ad68554e7507135638",
+    "BRATS_461": "bdf2bf9845f791f5de5454131a0477f1122fb67c351265541e41b688e42f0567"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "feature_names": [
+    "noise_CT",
+    "noise_MRI",
+    "contrast_CT",
+    "contrast_MRI"
+  ],
+  "guided_feature_names": [
+    "ni",
+    "nj",
+    "ci",
+    "cj",
+    "di",
+    "dj",
+    "ni^2",
+    "ni*ci",
+    "ci/(ni+1e-3)",
+    "log1p(100*ni)",
+    "ni-nj"
+  ],
+  "fixed_alpha": 0.0,
+  "models": {
+    "contrast_linear": {
+      "type": "Ordinary Least Squares Linear Regression; closed-form least squares",
+      "columns": [
+        2,
+        3
+      ],
+      "feature_mean": [
+        0.7398588382721207,
+        0.4499271706186472
+      ],
+      "feature_scale": [
+        0.15813100410741504,
+        0.09871866406151368
+      ],
+      "intercept": 0.1990909090909091,
+      "coefficients": [
+        -0.04889525726828346,
+        0.0363711836091447
+      ],
+      "rank": 3,
+      "clip": [
+        0.0,
+        2.5
+      ]
+    },
+    "noise_contrast_linear": {
+      "type": "Ordinary Least Squares Linear Regression; closed-form least squares",
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "feature_mean": [
+        0.04651751517150085,
+        0.047167704025487055,
+        0.7398588382721207,
+        0.4499271706186472
+      ],
+      "feature_scale": [
+        0.025197005691192587,
+        0.023712800658087705,
+        0.15813100410741504,
+        0.09871866406151368
+      ],
+      "intercept": 0.1990909090909091,
+      "coefficients": [
+        0.03460829436702881,
+        -0.1708728166198212,
+        -0.045488943549255416,
+        0.025284990079479874
+      ],
+      "rank": 5,
+      "clip": [
+        0.0,
+        2.5
+      ]
+    },
+    "guided_filter_ridge": {
+      "type": "Ridge Linear Regression (closed-form); per-modality excess-noise Guided Filter regularization multiplier",
+      "l2": 0.5,
+      "noise_floor": 0.015,
+      "feature_mean": [
+        0.04661536649671945,
+        0.04661536649671944,
+        0.5934262761897633,
+        0.5934262761897632,
+        0.043816084573203705,
+        0.043816084573203705,
+        0.002770900895511811,
+        0.027727181041390974,
+        18.27900457469066,
+        1.6301756369431755,
+        0.0
+      ],
+      "feature_scale": [
+        0.02445216763169152,
+        0.024452167631691515,
+        0.19544648945555163,
+        0.19544648945555163,
+        0.014610353926167427,
+        0.014610353926167429,
+        0.0024444229184825803,
+        0.01823638892787622,
+        17.794808263896194,
+        0.471026993653112,
+        0.03069559455742271
+      ],
+      "intercept": 1.7581818181818025,
+      "coefficients": [
+        -0.8825407709870291,
+        -0.954878051739172,
+        0.6073365610324377,
+        -0.27602684352743495,
+        -1.6306193429275808,
+        0.38631402279038823,
+        1.8856282529636514,
+        -0.5273329124691825,
+        -0.34695947301968927,
+        1.56778954903961,
+        0.0576240121901983
+      ],
+      "clip": [
+        0.0,
+        4.0
+      ]
+    }
+  },
+  "development_regression_stats": {
+    "contrast_linear": {
+      "mse": 0.2886484378393748,
+      "rmse": 0.5372601212070135,
+      "mae": 0.3312358766957609,
+      "r2": 0.010551009278919277
+    },
+    "noise_contrast_linear": {
+      "mse": 0.25998178010235956,
+      "rmse": 0.50988408496673,
+      "mae": 0.303366274465343,
+      "r2": 0.10881655257287026
+    },
+    "guided_filter_ridge": {
+      "mse": 1.686850951482894,
+      "rmse": 1.2987882627599057,
+      "mae": 1.0546372594751392,
+      "r2": 0.4775604935097737
+    }
+  },
+  "development_cases": [
+    "TRAIN_01",
+    "TRAIN_02",
+    "TRAIN_03",
+    "TRAIN_04",
+    "TRAIN_05",
+    "TRAIN_06",
+    "TRAIN_07",
+    "TRAIN_08",
+    "TRAIN_09",
+    "TRAIN_10",
+    "TRAIN_11",
+    "TRAIN_12",
+    "TRAIN_13",
+    "TRAIN_14",
+    "TRAIN_15",
+    "TRAIN_16",
+    "TRAIN_17",
+    "TRAIN_18",
+    "TRAIN_19",
+    "TRAIN_20",
+    "TRAIN_21",
+    "TRAIN_22",
+    "TRAIN_23",
+    "TRAIN_24",
+    "TRAIN_25",
+    "TRAIN_26",
+    "TRAIN_27",
+    "TRAIN_28",
+    "TRAIN_29",
+    "TRAIN_30",
+    "TRAIN_31",
+    "TRAIN_32",
+    "TRAIN_33",
+    "TRAIN_34",
+    "TRAIN_35",
+    "TRAIN_36",
+    "TRAIN_37",
+    "TRAIN_38",
+    "TRAIN_39",
+    "TRAIN_40",
+    "TRAIN_41",
+    "TRAIN_42",
+    "TRAIN_43",
+    "TRAIN_44",
+    "TRAIN_45",
+    "TRAIN_46",
+    "TRAIN_47",
+    "TRAIN_48",
+    "TRAIN_49",
+    "TRAIN_50"
+  ],
+  "target": "Argmax of clean-reference Q_AB/F over alpha grid (OLS) or per-modality Guided Filter kappa grid (guided_filter_ridge) on Train development only",
+  "alpha_grid": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5
+  ],
+  "kappa_grid": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0
+  ]
+}

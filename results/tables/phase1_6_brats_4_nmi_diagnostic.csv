@@ -1,0 +1,19 @@
+method,condition,nmi_A,nmi_B,nmi_mean,fg_frac_A,fg_frac_B
+GF-Ridge (IFS),clean,0.4605,0.6738,0.5672,0.1391,0.8609
+GF-Ridge (IFS),both_2pct,0.4107,0.5477,0.4792,0.1392,0.8608
+GF-Ridge (IFS),both_5pct,0.3445,0.4367,0.3906,0.4003,0.5997
+GF-Ridge (IFS),both_10pct,0.2875,0.3392,0.3134,0.4184,0.5816
+GF-Ridge (IFS),T1_high,0.3608,0.4997,0.4303,0.046,0.954
+GF-Ridge (IFS),T2_high,0.362,0.4174,0.3897,0.7511,0.2489
+local_variance + GF-Ridge,clean,0.5603,0.5825,0.5714,0.4965,0.5035
+local_variance + GF-Ridge,both_2pct,0.4558,0.4649,0.4603,0.5007,0.4993
+local_variance + GF-Ridge,both_5pct,0.3654,0.3744,0.3699,0.5108,0.4892
+local_variance + GF-Ridge,both_10pct,0.2967,0.298,0.2973,0.515,0.485
+local_variance + GF-Ridge,T1_high,0.3283,0.3365,0.3324,0.8996,0.1004
+local_variance + GF-Ridge,T2_high,0.332,0.3305,0.3313,0.1218,0.8782
+New_Candidate,clean,0.5581,0.582,0.5701,0.4965,0.5035
+New_Candidate,both_2pct,0.4709,0.4816,0.4763,0.5007,0.4993
+New_Candidate,both_5pct,0.3818,0.3885,0.3852,0.5108,0.4892
+New_Candidate,both_10pct,0.3176,0.3195,0.3185,0.515,0.485
+New_Candidate,T1_high,0.339,0.3462,0.3426,0.8996,0.1004
+New_Candidate,T2_high,0.3405,0.3428,0.3417,0.1218,0.8782

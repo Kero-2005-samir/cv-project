@@ -1,0 +1,7 @@
+dataset,case_id,selection
+brats_confirmatory,BRATS_199,worst_clean
+brats_confirmatory,BRATS_033,median_clean
+ct_mri,vestibular-schwannoma__sub-09,worst_clean
+ct_mri,vestibular-schwannoma__sub-11,median_clean
+ixi,IXI034,worst_clean
+ixi,IXI027,median_clean

@@ -1,0 +1,162 @@
+{
+  "warmups": 20,
+  "repeats": 120,
+  "datasets": {
+    "harvard": {
+      "shape": "256x256",
+      "sample_case": "TEST_01",
+      "end_to_end": {
+        "Patel_IFS_fixed": {
+          "mean_ms": 11.891,
+          "std_ms": 1.359,
+          "median_ms": 11.732,
+          "p10_ms": 10.458,
+          "p90_ms": 13.28,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "GFF_original": {
+          "mean_ms": 33.869,
+          "std_ms": 3.092,
+          "median_ms": 32.757,
+          "p10_ms": 30.565,
+          "p90_ms": 38.526,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "New_Candidate": {
+          "mean_ms": 13.258,
+          "std_ms": 0.87,
+          "median_ms": 13.099,
+          "p10_ms": 12.186,
+          "p90_ms": 14.379,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B0_IFS": {
+          "mean_ms": 14.202,
+          "std_ms": 0.967,
+          "median_ms": 14.115,
+          "p10_ms": 13.024,
+          "p90_ms": 15.61,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B1_LV": {
+          "mean_ms": 13.146,
+          "std_ms": 0.884,
+          "median_ms": 12.93,
+          "p10_ms": 12.195,
+          "p90_ms": 14.584,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B2_NoiseCorrected_LV": {
+          "mean_ms": 15.575,
+          "std_ms": 0.954,
+          "median_ms": 15.528,
+          "p10_ms": 14.399,
+          "p90_ms": 16.76,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B3_NoiseNormalized_LV": {
+          "mean_ms": 15.372,
+          "std_ms": 0.929,
+          "median_ms": 15.244,
+          "p10_ms": 14.268,
+          "p90_ms": 16.458,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B4_NoiseAware_Soft": {
+          "mean_ms": 15.952,
+          "std_ms": 1.024,
+          "median_ms": 15.901,
+          "p10_ms": 14.642,
+          "p90_ms": 17.312,
+          "warmups": 20,
+          "repeats": 120
+        }
+      }
+    },
+    "brats": {
+      "shape": "240x240",
+      "sample_case": "BRATS_206",
+      "end_to_end": {
+        "Patel_IFS_fixed": {
+          "mean_ms": 6.714,
+          "std_ms": 0.627,
+          "median_ms": 6.523,
+          "p10_ms": 6.105,
+          "p90_ms": 7.633,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "GFF_original": {
+          "mean_ms": 19.146,
+          "std_ms": 1.017,
+          "median_ms": 18.915,
+          "p10_ms": 18.016,
+          "p90_ms": 20.448,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "New_Candidate": {
+          "mean_ms": 8.939,
+          "std_ms": 0.786,
+          "median_ms": 8.719,
+          "p10_ms": 8.127,
+          "p90_ms": 10.017,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B0_IFS": {
+          "mean_ms": 10.785,
+          "std_ms": 0.946,
+          "median_ms": 10.685,
+          "p10_ms": 9.664,
+          "p90_ms": 11.754,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B1_LV": {
+          "mean_ms": 9.12,
+          "std_ms": 0.786,
+          "median_ms": 8.937,
+          "p10_ms": 8.245,
+          "p90_ms": 10.277,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B2_NoiseCorrected_LV": {
+          "mean_ms": 11.266,
+          "std_ms": 0.822,
+          "median_ms": 11.319,
+          "p10_ms": 10.166,
+          "p90_ms": 12.21,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B3_NoiseNormalized_LV": {
+          "mean_ms": 11.057,
+          "std_ms": 0.742,
+          "median_ms": 10.881,
+          "p10_ms": 10.154,
+          "p90_ms": 12.008,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "B4_NoiseAware_Soft": {
+          "mean_ms": 11.889,
+          "std_ms": 1.216,
+          "median_ms": 11.729,
+          "p10_ms": 10.5,
+          "p90_ms": 13.367,
+          "warmups": 20,
+          "repeats": 120
+        }
+      }
+    }
+  }
+}

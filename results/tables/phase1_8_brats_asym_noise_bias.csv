@@ -1,0 +1,11 @@
+method,condition,noisy_weight_mean,noisy_frac_gt_0.5,nmi_clean_src,nmi_noisy_src
+B0_IFS,T1_high,0.046,0.046,0.5355,0.3924
+B0_IFS,T2_high,0.2489,0.2489,0.3865,0.4554
+B1_LV,T1_high,0.8996,0.8996,0.3376,0.3352
+B1_LV,T2_high,0.8782,0.8782,0.3322,0.3379
+B2_NoiseCorrected_LV,T1_high,0.4125,0.0519,0.43,0.3243
+B2_NoiseCorrected_LV,T2_high,0.392,0.0357,0.4436,0.3345
+B3_NoiseNormalized_LV,T1_high,0.6016,0.6016,0.4217,0.2929
+B3_NoiseNormalized_LV,T2_high,0.5866,0.5866,0.43,0.3036
+B4_NoiseAware_Soft,T1_high,0.4316,0.0519,0.3834,0.3167
+B4_NoiseAware_Soft,T2_high,0.415,0.0357,0.381,0.3242

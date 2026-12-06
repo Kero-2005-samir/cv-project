@@ -1,0 +1,636 @@
+{
+  "source_url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task01_BrainTumour.tar",
+  "selection": "First 24 imagesTr members in archive; convenience sample, not a random sample of all MSD",
+  "license": "CC-BY-SA 4.0",
+  "channels": {
+    "T1": 1,
+    "T2": 3
+  },
+  "split_seed": 20261113,
+  "subjects": [
+    {
+      "subject": "BRATS_457",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_457.nii.gz",
+      "sha256": "9860667a745293f449e0885e95fc5627f4f65efd52597ff7d1c41801c9bc34fc",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        49,
+        70,
+        90
+      ],
+      "scales": [
+        668.0,
+        756.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_306",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_306.nii.gz",
+      "sha256": "2c5ff53ca70950f321a2268871e5e6e90900909f433504f3f766aed770a62325",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        49,
+        70,
+        91
+      ],
+      "scales": [
+        618.0,
+        1813.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_206",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_206.nii.gz",
+      "sha256": "cb7547bb3ea75ca639409e71c71ffcaaad2de2a61f7ac4bc0b304636d7f12c06",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        56,
+        76,
+        95
+      ],
+      "scales": [
+        1104.0,
+        1296.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_449",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_449.nii.gz",
+      "sha256": "ed83bc811d99b9550adc3352b7fdba8d403262e566edb7791ec22617199fab14",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        48,
+        68,
+        88
+      ],
+      "scales": [
+        176.0,
+        338.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_318",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_318.nii.gz",
+      "sha256": "5d9578ea8e4b976bc261d2f4fb71925ef540864864362cd453344852d8307435",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        50,
+        71,
+        92
+      ],
+      "scales": [
+        676.0,
+        1933.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_218",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_218.nii.gz",
+      "sha256": "212195d9b279866b021b4a6e9288cbc8ee46084932caf9574bf0aad958b68096",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        51,
+        72,
+        93
+      ],
+      "scales": [
+        1083.0,
+        1149.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_434",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_434.nii.gz",
+      "sha256": "f4b7452ea4dd26a959701c90a78e7dbe7993ae56b4a047d6aadfdfc7a01ce61a",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        48,
+        68,
+        88
+      ],
+      "scales": [
+        304.0,
+        493.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_365",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_365.nii.gz",
+      "sha256": "b0b81546df35e6e61517de0e1761f5d0726ee304958f0a1460288f0cafff71fd",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        52,
+        72,
+        92
+      ],
+      "scales": [
+        577.0,
+        473.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_265",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_265.nii.gz",
+      "sha256": "5a2dc54b729b9fe17a04fdf6ce7971f78beeb14b2e6b7e35d16f0733ab775d9b",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        55,
+        74,
+        94
+      ],
+      "scales": [
+        1106.0,
+        1147.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_214",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_214.nii.gz",
+      "sha256": "981ac8d5e1a09c2672afab35a446df46f4ae99782d792a21e45948e13d6f41a5",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        51,
+        70,
+        90
+      ],
+      "scales": [
+        1141.0,
+        1081.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_314",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_314.nii.gz",
+      "sha256": "c7976c3e8d7795eb4f3cc7517b902795598784e1ad2b8e3172e133926e697952",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        48,
+        68,
+        89
+      ],
+      "scales": [
+        563.0,
+        381.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_445",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_445.nii.gz",
+      "sha256": "ebd16e458843653eed3c5333c5ae7910c246143d4a067a19304d7e62a520b541",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        49,
+        70,
+        90
+      ],
+      "scales": [
+        333.0,
+        887.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_269",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_269.nii.gz",
+      "sha256": "f791e7820b82ec8d6ee90853248b2582aab99486072d812d3958fd9186844ed4",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        48,
+        68,
+        88
+      ],
+      "scales": [
+        1185.0,
+        1150.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_369",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_369.nii.gz",
+      "sha256": "1fc10f0832c0ba34cf708886c1f0a2d249851e79b91f924d91a033aa8b353ded",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        49,
+        70,
+        91
+      ],
+      "scales": [
+        577.0,
+        437.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_438",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_438.nii.gz",
+      "sha256": "c484a59b1a87fbce42ee5a2ecf1826e22d3d0c6ba6512b6f1737ba1049baa901",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        47,
+        67,
+        87
+      ],
+      "scales": [
+        296.0,
+        623.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_277",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_277.nii.gz",
+      "sha256": "dcb6b0d6dbaf19256773c8203eb893acbd84641315f47f9c1a9ed5fd9f73d0be",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        54,
+        73,
+        92
+      ],
+      "scales": [
+        514.0,
+        676.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_377",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_377.nii.gz",
+      "sha256": "2247fb96d9babcc18efefc342cd3f80ba860778e62b711ea15b73ec55955e648",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        49,
+        70,
+        90
+      ],
+      "scales": [
+        540.0,
+        380.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_426",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_426.nii.gz",
+      "sha256": "0a6b0cc315592f46e526419816038a6e2347edb0c04ebbf11ec6c4a2ff5cad97",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        52,
+        72,
+        92
+      ],
+      "scales": [
+        409.0,
+        807.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_095",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_095.nii.gz",
+      "sha256": "126b605c4d59e7b39554c4e6e62797710af8ac1779fcd3f0a5feef072b142288",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        48,
+        69,
+        90
+      ],
+      "scales": [
+        1206.0,
+        1178.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_222",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_222.nii.gz",
+      "sha256": "64414dfe584da192a80b97229d33b7412ef276e2eba8a10a239285286fb7286a",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        51,
+        72,
+        92
+      ],
+      "scales": [
+        1088.0,
+        1133.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_195",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_195.nii.gz",
+      "sha256": "80e8b2513a1cb5c08a5f889346b0a0330a9022c00ed49621b747e80515724fb3",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        50,
+        72,
+        93
+      ],
+      "scales": [
+        1056.0,
+        1243.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_473",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_473.nii.gz",
+      "sha256": "d2bfea33e6012b9b4f4d4c66e6a6a8008200f9199508dad53eb98fbe351cd515",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        63,
+        80,
+        97
+      ],
+      "scales": [
+        910.0,
+        1748.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "development"
+    },
+    {
+      "subject": "BRATS_322",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_322.nii.gz",
+      "sha256": "3575f0079f5628d7bc7c2e1c5dfa7fc3b0e58246a9d2d51d88882484e8020baf",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        49,
+        70,
+        90
+      ],
+      "scales": [
+        468.0,
+        339.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    },
+    {
+      "subject": "BRATS_241",
+      "archive_member": "Task01_BrainTumour/imagesTr/BRATS_241.nii.gz",
+      "sha256": "1cb20735394c7d7e0b62d1b5b4ba8b30e9fb2d4b92469f41ad93b3be0cabfa12",
+      "shape": [
+        240,
+        240,
+        155,
+        4
+      ],
+      "slices": [
+        52,
+        72,
+        92
+      ],
+      "scales": [
+        1067.0,
+        1164.0
+      ],
+      "axis_codes": [
+        "R",
+        "A",
+        "S"
+      ],
+      "split": "test"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "frozen_model_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "selected_variant": "A5_B2_GF_Ridge",
+  "transfer_mapping": {
+    "ixi": "brats",
+    "ct_mri": "harvard"
+  },
+  "bootstrap_seed": 771,
+  "n_bootstrap_resamples": 10000,
+  "metrics": [
+    "qabf",
+    "nmi",
+    "ssim",
+    "ms_ssim",
+    "vif",
+    "fmi_grad",
+    "sf",
+    "entropy"
+  ],
+  "qc_rules": {
+    "target_subjects_min": 30,
+    "ixi_min_brain_dice": 0.75,
+    "ct_mri_min_head_dice": 0.7,
+    "slice_fractions": [
+      0.35,
+      0.5,
+      0.65
+    ],
+    "target_shape": [
+      256,
+      256
+    ]
+  },
+  "phase2_methods": [
+    "Patel_original",
+    "GFF_original",
+    "A1_LV_Raw",
+    "A4_B2_GF_Gated",
+    "A5_B2_GF_Ridge"
+  ],
+  "phase3a_methods": [
+    "Bilateral_Patel",
+    "Bilateral_GFF",
+    "NLM_Patel",
+    "NLM_GFF"
+  ],
+  "phase3b_methods": [
+    "A5_float32_matched",
+    "IFCNN_MAX",
+    "SwinFusion_Med",
+    "CDDFuse_MIF",
+    "EMMA"
+  ],
+  "phase3b_protocol_id": "62b96cae62e65bbc03691e97f417987182d23ee4232972c3a7ba185bc46261db",
+  "unavailable_models": {
+    "CGCN_Fusion_2025": {
+      "title": "CGCN-Fusion (2025)",
+      "publication": "Computers and Electrical Engineering, Vol. 124, 110359 (2025)",
+      "doi": "10.1016/j.compeleceng.2025.110359",
+      "status": "unavailable_unverified",
+      "reason": "Systematic search across GitHub, GitLab, and publication supplementary links confirmed no official public source repository or pretrained checkpoint weights have been released by the authors. Per protocol integrity rules, no architecture or weights were fabricated.",
+      "replacement_methods": [
+        "CDDFuse_MIF",
+        "EMMA"
+      ],
+      "replacement_justification": "Replaced by two peer-reviewed CVPR state-of-the-art multimodal image fusion models with complete official PyTorch architectures and SHA-verified pretrained checkpoints distributed directly inside their authors' repositories: CDDFuse (CVPR 2023, dedicated medical fusion weights CDDFuse_MIF.pth) and EMMA (CVPR 2024, equivariant self-supervised U-Fuser EMMA.pth)."
+    }
+  }
+}

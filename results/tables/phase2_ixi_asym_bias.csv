@@ -1,0 +1,13 @@
+method,condition,noisy_weight_mean,noisy_frac_gt_0.5,nmi_clean_src,nmi_noisy_src
+Patel_original,asym_gaussian_10_2,0.1107,0.1107,0.2448,0.2205
+Patel_original,asym_rician_10_2,0.0645,0.0645,0.2323,0.2028
+Patel_original,asym_rician_2_10,0.2791,0.2791,0.2155,0.2313
+A1_LV_Raw,asym_gaussian_10_2,0.7976,0.7976,0.235,0.2511
+A1_LV_Raw,asym_rician_10_2,0.8845,0.8845,0.1904,0.202
+A1_LV_Raw,asym_rician_2_10,0.8007,0.8007,0.1909,0.1747
+A4_B2_GF_Gated,asym_gaussian_10_2,0.3277,0.1436,0.4525,0.3321
+A4_B2_GF_Gated,asym_rician_10_2,0.4336,0.1017,0.3958,0.3141
+A4_B2_GF_Gated,asym_rician_2_10,0.3973,0.0588,0.4067,0.3143
+A5_B2_GF_Ridge,asym_gaussian_10_2,0.3277,0.1436,0.436,0.3115
+A5_B2_GF_Ridge,asym_rician_10_2,0.4336,0.1017,0.4046,0.3061
+A5_B2_GF_Ridge,asym_rician_2_10,0.3973,0.0588,0.4305,0.2984

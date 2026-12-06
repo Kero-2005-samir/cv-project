@@ -1,0 +1,30 @@
+{
+  "development": [
+    "BRATS_365",
+    "BRATS_473",
+    "BRATS_426",
+    "BRATS_314",
+    "BRATS_222",
+    "BRATS_449",
+    "BRATS_306",
+    "BRATS_095",
+    "BRATS_434",
+    "BRATS_195",
+    "BRATS_457",
+    "BRATS_318"
+  ],
+  "test": [
+    "BRATS_218",
+    "BRATS_277",
+    "BRATS_369",
+    "BRATS_269",
+    "BRATS_241",
+    "BRATS_438",
+    "BRATS_377",
+    "BRATS_445",
+    "BRATS_214",
+    "BRATS_265",
+    "BRATS_206",
+    "BRATS_322"
+  ]
+}

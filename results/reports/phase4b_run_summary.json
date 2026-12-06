@@ -1,0 +1,15 @@
+{
+  "frozen_model_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "ranked_cohorts": [
+    "brats_confirmatory",
+    "ct_mri",
+    "ixi"
+  ],
+  "source_map_cohorts": [
+    "brats_confirmatory",
+    "ct_mri",
+    "ixi"
+  ],
+  "missing_map_cohorts": [],
+  "scope": "Descriptive post-hoc analysis, no clinical artifact ground truth or model adjustment."
+}

@@ -1,0 +1,13 @@
+method,condition,noisy_weight_mean,noisy_frac_gt_0.5,nmi_clean_src,nmi_noisy_src
+A0_Patel,T1_high,0.046,0.046,0.2921,0.2592
+A0_Patel,T2_high,0.2489,0.2489,0.2598,0.2873
+A1_LV_Raw,T1_high,0.8996,0.8996,0.2276,0.2302
+A1_LV_Raw,T2_high,0.8782,0.8782,0.2037,0.2112
+A2_B2_Raw,T1_high,0.4177,0.0616,0.2434,0.221
+A2_B2_Raw,T2_high,0.3968,0.0452,0.2681,0.2494
+A3_B2_GF_Ungated,T1_high,0.4177,0.0616,0.427,0.3309
+A3_B2_GF_Ungated,T2_high,0.3968,0.0452,0.4404,0.3428
+A4_B2_GF_Gated,T1_high,0.4177,0.0616,0.4369,0.3296
+A4_B2_GF_Gated,T2_high,0.3968,0.0452,0.4512,0.3409
+A5_B2_GF_Ridge,T1_high,0.4177,0.0616,0.4518,0.3278
+A5_B2_GF_Ridge,T2_high,0.3968,0.0452,0.4664,0.3389

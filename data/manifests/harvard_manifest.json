@@ -1,0 +1,922 @@
+{
+  "dataset_name": "Medical-image-fusion-dataset-master (Whole Brain Atlas / AANLIB CT-MRI)",
+  "source_dir": "Medical-image-fusion-dataset-master/Medical image fusion",
+  "modalities": {
+    "A": "CT",
+    "B": "MRI"
+  },
+  "split_policy": "Preserves repository Train (50 pairs) as development and Test (15 pairs) as held-out test",
+  "normalization": "uint8 JPEG grayscale luminance / 255.0 into [0, 1]",
+  "cases": [
+    {
+      "case_id": "TRAIN_01",
+      "split": "development",
+      "case_uid": 1,
+      "source_ct": "Train/CT/1.jpg",
+      "source_mri": "Train/MRI/1.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "176cdd9b155a42d91a80a5ab64813953267b8e50a9ed44b3dd4534006b659f00",
+      "mri_sha256": "8f8b3a992a98527116af6a7ee71dbe90393a82bc7329e2e635c6757d99e641c7",
+      "pair_sha256": "697e96196bfd70722cfe4c909eba09c6a25cf0fcc65618e861c5e23364e50fb5"
+    },
+    {
+      "case_id": "TRAIN_02",
+      "split": "development",
+      "case_uid": 2,
+      "source_ct": "Train/CT/2.jpg",
+      "source_mri": "Train/MRI/2.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "fbd63cd73125f42ce5aa1a04ddf4c0c18cd4ea0cd37934639bf17cfffd789463",
+      "mri_sha256": "c1ecca1a292541c5dfe279e42760614e9fafa8e2882ba0d735b2dcb888d8bf8d",
+      "pair_sha256": "5c20a9fc6fa574c28a7e881450976c7a6fcd28b8f7d15b2daf6f40cc5766d3b2"
+    },
+    {
+      "case_id": "TRAIN_03",
+      "split": "development",
+      "case_uid": 3,
+      "source_ct": "Train/CT/3.jpg",
+      "source_mri": "Train/MRI/3.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "01e82a0a859fc8cedfbe0f212d2ab445a924a329db3cd42056fbf37a7340e0fb",
+      "mri_sha256": "cb4594660ea4051ab0ed03400be5f26574c11d82497bfb5999d87254530a59b8",
+      "pair_sha256": "f9cadb335d44b251a0d9d6911e2c5394d4902b152035d87818fa1d8d68e7040c"
+    },
+    {
+      "case_id": "TRAIN_04",
+      "split": "development",
+      "case_uid": 4,
+      "source_ct": "Train/CT/4.jpg",
+      "source_mri": "Train/MRI/4.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "a9b151c5710a6ea2f747c861ef2976cb257cbd87a7aabdcba683b56c57d36a45",
+      "mri_sha256": "e0ec0313060a6a967c79418791e323c5d8dc55549b4403f32e5775a27b477f80",
+      "pair_sha256": "de90931f5743e797bf4eceb164ff6498348b9f498c117fba777fbd704b6e5d0a"
+    },
+    {
+      "case_id": "TRAIN_05",
+      "split": "development",
+      "case_uid": 5,
+      "source_ct": "Train/CT/5.jpg",
+      "source_mri": "Train/MRI/5.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "7450c71b3ac187d109a3bd287babb5b70a43b1e32f708a1907f6ca6993ae1643",
+      "mri_sha256": "b18c961eed42b9f7b46d3751d24fbebee67f82accbb2253dc9e7f4b155964415",
+      "pair_sha256": "6bcd2a7ccd2a590481d667bd90e097f3ccd5f3c207b619057036e7af5fd9d29a"
+    },
+    {
+      "case_id": "TRAIN_06",
+      "split": "development",
+      "case_uid": 6,
+      "source_ct": "Train/CT/6.jpg",
+      "source_mri": "Train/MRI/6.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "3d0fc1905b5ab1894ce7145ddd15fc52e2bc30316bf41fc208ca8f4a6638f45c",
+      "mri_sha256": "b26b5af872bdc3a7815d8e370c9e398a0ac92bca5999ae14c219c0f9ffcd1f43",
+      "pair_sha256": "3c4a56573a96ffd5e110fe1160ee75ca31488afdc75bfba4d8e1eaf33a3c28fd"
+    },
+    {
+      "case_id": "TRAIN_07",
+      "split": "development",
+      "case_uid": 7,
+      "source_ct": "Train/CT/7.jpg",
+      "source_mri": "Train/MRI/7.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "108143fc62c2bdde7e1ffb703dc48ae0a947efcb8b273ce34a62c9346f89ce6c",
+      "mri_sha256": "846e9f42a6d51ed09cca0131cba1591fcce2fd32d32d5ffcb7bf1e1c925d5aa3",
+      "pair_sha256": "ce5dd9a96dbc97af49342552edbcd00e4fc608ed6e3656f8b248fead433d9977"
+    },
+    {
+      "case_id": "TRAIN_08",
+      "split": "development",
+      "case_uid": 8,
+      "source_ct": "Train/CT/8.jpg",
+      "source_mri": "Train/MRI/8.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "72898c042f44850260ad7f8431ad71ba2e631fa06b93cb7091c2758c2c2c9770",
+      "mri_sha256": "015738e97c5147463b83670500645073aabef5726a66805432ca7ec7ead7d2a4",
+      "pair_sha256": "0daef6e165ec9f43eba24d976a30aba17d1628ba0ed3f0806b3dd401fdf07e28"
+    },
+    {
+      "case_id": "TRAIN_09",
+      "split": "development",
+      "case_uid": 9,
+      "source_ct": "Train/CT/9.jpg",
+      "source_mri": "Train/MRI/9.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "76b2a05809feab75fa77220287aa70bd50d10d4fa3eb1433ae08e512c4f8ff43",
+      "mri_sha256": "8494ecea1ed5334f1462372d371b88af13869705f0fe98d9781c70e61a213490",
+      "pair_sha256": "9bb23535789e12d8eeb583229a9cc1b9b216f444ea1c3d536446ed9e4e9b48fd"
+    },
+    {
+      "case_id": "TRAIN_10",
+      "split": "development",
+      "case_uid": 10,
+      "source_ct": "Train/CT/10.jpg",
+      "source_mri": "Train/MRI/10.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "41846b62b01dbd4d5e6b4ef2dd5801827797116e2f8fa378e23ff79a7ca4b247",
+      "mri_sha256": "c6b5abadf09a34409848b8de8b46ff288d05c1946fcb357d1cf5402449b107e8",
+      "pair_sha256": "ccb74138e7338e45517cc1608be21cde1d0d50959871cec92f8a874c72f23674"
+    },
+    {
+      "case_id": "TRAIN_11",
+      "split": "development",
+      "case_uid": 11,
+      "source_ct": "Train/CT/11.jpg",
+      "source_mri": "Train/MRI/11.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "bc6a7559e0e28fc2b1015fa94447fe38feca5c3941234480c4865884bd536b7b",
+      "mri_sha256": "aceead4dfeaad8155de17afa2a7020bc143d2f74a5f2f8faff7cc5c0fa59942c",
+      "pair_sha256": "8bdb0f94b073b36d0b6e2f5e485429a1148b03bd06ed972ebb848680325b8265"
+    },
+    {
+      "case_id": "TRAIN_12",
+      "split": "development",
+      "case_uid": 12,
+      "source_ct": "Train/CT/12.jpg",
+      "source_mri": "Train/MRI/12.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "6b0f53b74e939c4fbddd2bd424e8680831b631a4d011ac7a7c557f344c2e9d59",
+      "mri_sha256": "6b0f53b74e939c4fbddd2bd424e8680831b631a4d011ac7a7c557f344c2e9d59",
+      "pair_sha256": "6ccd82bdb4d1cafe27c2c5caa5a00f265ccfaded8256ba2ea202ede6be00516c"
+    },
+    {
+      "case_id": "TRAIN_13",
+      "split": "development",
+      "case_uid": 13,
+      "source_ct": "Train/CT/13.jpg",
+      "source_mri": "Train/MRI/13.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "5957ec87859d81652aef88dbbd7249bce81481d2f11504ab3ab32d3d5f699abc",
+      "mri_sha256": "ade0a17bf12184d8a852dd7a919028579257f60553ff534170e3d77789b20152",
+      "pair_sha256": "c7d2bc16c6fc6c7a170865c0595e2e6cca69bb21c4f6da5733b79f045da222d1"
+    },
+    {
+      "case_id": "TRAIN_14",
+      "split": "development",
+      "case_uid": 14,
+      "source_ct": "Train/CT/14.jpg",
+      "source_mri": "Train/MRI/14.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "e79560c030b1cdf7c1da9d211969fae4f280f4497b23797eb15217330a091d62",
+      "mri_sha256": "4aa0dd256aa59748a14d9ffb95b425b3ee5540b4ac45238def7fd772b02a6104",
+      "pair_sha256": "c87a71364b95b8486265abed07a5405148bb65aab6fc030fdeb559585585837d"
+    },
+    {
+      "case_id": "TRAIN_15",
+      "split": "development",
+      "case_uid": 15,
+      "source_ct": "Train/CT/15.jpg",
+      "source_mri": "Train/MRI/15.jpg",
+      "shape": [
+        512,
+        512
+      ],
+      "ct_sha256": "dcf4ccf233baa29a6e2ee24b87b41766faab0f5b5db2ab134a21f1a0ce7fe827",
+      "mri_sha256": "2b47b59fd88cee80cc38cef4c6ec4bff6dcdad4130dd71bf2859a3a18eb7f9ae",
+      "pair_sha256": "294ee2ba4f5da30f2dcc85eebe50ac571ffc9c10116e1a4ea1442e15709280dd"
+    },
+    {
+      "case_id": "TRAIN_16",
+      "split": "development",
+      "case_uid": 16,
+      "source_ct": "Train/CT/16.jpg",
+      "source_mri": "Train/MRI/16.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "aed016fe6b989d0a77c1fe68409a1585ece51190afec3e0a367ec7b01d299c3a",
+      "mri_sha256": "544a66559dd6ed28a5f4dc884e46fc6d73d1a6805c6e36b8e5341a4b145b49f4",
+      "pair_sha256": "3bc780de1ad538a478afa1dab91be252490a412fb56f1f75d1e972601d8bb267"
+    },
+    {
+      "case_id": "TRAIN_17",
+      "split": "development",
+      "case_uid": 17,
+      "source_ct": "Train/CT/17.jpg",
+      "source_mri": "Train/MRI/17.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "6e44c9bc32c162cf812a509926aa7ad30b741bd800fa9308f661439c98e3f9b2",
+      "mri_sha256": "4cf93b416ded924902bf13fcf8020ab090e68405c6358e6f6b368a47355050b3",
+      "pair_sha256": "2f8c6bfdd36eb0deb3ed7b9c98e8c47f4699af76f2f7a2933b4b2e35301c80ab"
+    },
+    {
+      "case_id": "TRAIN_18",
+      "split": "development",
+      "case_uid": 18,
+      "source_ct": "Train/CT/18.jpg",
+      "source_mri": "Train/MRI/18.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "846b7b07973ca68e95149dfa4c46ee4954fae04a313438eff7f5735dd4a4881b",
+      "mri_sha256": "b8d567478c8f23b16e9fed5da965c5100d1d8addb1818a5414f36e6f08ed6c7c",
+      "pair_sha256": "5e177f5a6aa90f94c4a8f00c8f9e788748599c256a02777d138357c71a037352"
+    },
+    {
+      "case_id": "TRAIN_19",
+      "split": "development",
+      "case_uid": 19,
+      "source_ct": "Train/CT/19.jpg",
+      "source_mri": "Train/MRI/19.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "0c8b7b9981e5a2e9e2bd62bc0f817f84c513a0c72a5172fbbb363ca0fb151591",
+      "mri_sha256": "b0a8fdd44e5f1579d6c7a009bbd3c605b255da8322a5d106d7f8e5b6f2f1f6b1",
+      "pair_sha256": "f4b46858cf67bd7416f0fedecbc53f7e92d873e04e6ccd5907b02e3742d8607c"
+    },
+    {
+      "case_id": "TRAIN_20",
+      "split": "development",
+      "case_uid": 20,
+      "source_ct": "Train/CT/20.jpg",
+      "source_mri": "Train/MRI/20.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "f79e8492605626a1674813b8f9527209f3b64e3ac06c0cc926d73f7c6e7aa94b",
+      "mri_sha256": "229838295dea1499a2f7fa67e1a4ac82328ddb5fdc377b6186cebbf201e46bf2",
+      "pair_sha256": "30d725a707866d3cb1819df9af6b70717e956065062695c6276d442cb5fa5d34"
+    },
+    {
+      "case_id": "TRAIN_21",
+      "split": "development",
+      "case_uid": 21,
+      "source_ct": "Train/CT/21.jpg",
+      "source_mri": "Train/MRI/21.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "d99762fd0f5430bf9431a045e0d51d91f5f22fbd2911bacbba94d1bddff8d6da",
+      "mri_sha256": "66f2d5475a910c70bfe3efacfd11b68cb4c3932235a802c6ebb79f3f79cc20da",
+      "pair_sha256": "0a6544a67c5434f42b6c16794974ef5cfeb100fc8b150203347c63fd0c27a59b"
+    },
+    {
+      "case_id": "TRAIN_22",
+      "split": "development",
+      "case_uid": 22,
+      "source_ct": "Train/CT/22.jpg",
+      "source_mri": "Train/MRI/22.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "e5021a45ff40cf037fcacc3b549a49048f66a8456faf721e6e9548ee11ff1d0d",
+      "mri_sha256": "91ded5a2eb5c9cf56f7566b4e153a4496cf7c3da8ea583c9d85cadd901204670",
+      "pair_sha256": "0b55b813459b4516550d39d19ec11ce84775e3d9c6511cb29234cac9c4f135dd"
+    },
+    {
+      "case_id": "TRAIN_23",
+      "split": "development",
+      "case_uid": 23,
+      "source_ct": "Train/CT/23.jpg",
+      "source_mri": "Train/MRI/23.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "973e7a3647bee780cbcfd1601970dd6b58a3b9304ecbe8ece1a0a2ab6d10238a",
+      "mri_sha256": "e53c1da8a13154fb04a366716147e08feebcb201f00c6e88a98a4d312aa50ab8",
+      "pair_sha256": "03673ff2f0d1591dec2b4a435f3c4eda08dac7247317dd4f004d4bd04ca8872d"
+    },
+    {
+      "case_id": "TRAIN_24",
+      "split": "development",
+      "case_uid": 24,
+      "source_ct": "Train/CT/24.jpg",
+      "source_mri": "Train/MRI/24.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "22bfb7c75a633bbf14cd7cea732924e3341f2dd4222e753095f0f4c9a06d28ab",
+      "mri_sha256": "044d14b1224f4a8ed97239c9a9c894f1cd07b097980651f902293722b03bc51e",
+      "pair_sha256": "11c52355de6d0588120f710b34a38540215ebde4a731b4c828e567d4e824683b"
+    },
+    {
+      "case_id": "TRAIN_25",
+      "split": "development",
+      "case_uid": 25,
+      "source_ct": "Train/CT/25.jpg",
+      "source_mri": "Train/MRI/25.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "54269faf5fde887f1642a84bee3cb8b94aaad63b5d05cb155e0763fec6c54e96",
+      "mri_sha256": "9f3c63f4ed30a8f0bc6bf84472c547cece2e8cfc387a9a684354c68f1cb84094",
+      "pair_sha256": "ae42a109452432dbeebb354cc837418d4585a86c96331fed718d142b312ced77"
+    },
+    {
+      "case_id": "TRAIN_26",
+      "split": "development",
+      "case_uid": 26,
+      "source_ct": "Train/CT/26.jpg",
+      "source_mri": "Train/MRI/26.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "d1f9f266f34b8bfc2e669598a005cd1ecf5afbd01decc379221ef7c60c63f818",
+      "mri_sha256": "d51baa9f12d2844a2cf7837102142b9c83151090bb009b2291ce3fefcc2834c9",
+      "pair_sha256": "bba28b4ce5653eb973a138353cab6b96ee2e739be8a451c481a97f875a13c95e"
+    },
+    {
+      "case_id": "TRAIN_27",
+      "split": "development",
+      "case_uid": 27,
+      "source_ct": "Train/CT/27.jpg",
+      "source_mri": "Train/MRI/27.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "d5c98154da5169d4778d5d3b673d79e584711ea304855db77a5944c1f171abf6",
+      "mri_sha256": "1857629a1a8dc2a9e293771750bd07c06662d6bcf0326c78d11e8f2adc405f0a",
+      "pair_sha256": "2cf00653ff0f997f645f6fa7ab3d6a34432f230e21a4ecb0638a81f7dde81abf"
+    },
+    {
+      "case_id": "TRAIN_28",
+      "split": "development",
+      "case_uid": 28,
+      "source_ct": "Train/CT/28.jpg",
+      "source_mri": "Train/MRI/28.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "ee6e7ff1be5a470cf2e3650e207e2073c85e6839b17c058688c60264aa6ace8b",
+      "mri_sha256": "979389b7e6d32d5fea6a462372602a2d25af84993557c48162d56c2357c22aea",
+      "pair_sha256": "b5eb642c2ae41f43f7a45d5c1914d565ca32d9cd43c90284f3b93af5b2ad3d5b"
+    },
+    {
+      "case_id": "TRAIN_29",
+      "split": "development",
+      "case_uid": 29,
+      "source_ct": "Train/CT/29.jpg",
+      "source_mri": "Train/MRI/29.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "6caa0e06360fb878a36e923dc26af35b320660b8dcdc75641e493012274683d9",
+      "mri_sha256": "42aebd9f258ad55cb0f7d3a3252aa1ad628a5ab3b56d5b290ec7b02f1c3187d0",
+      "pair_sha256": "78df22c7a5c938483dd33ed837bde08ab510b814043600c5e8fdeaa9187f2698"
+    },
+    {
+      "case_id": "TRAIN_30",
+      "split": "development",
+      "case_uid": 30,
+      "source_ct": "Train/CT/30.jpg",
+      "source_mri": "Train/MRI/30.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "7bc56d25709ac6acfa74da457b58e4ca4281ecff50a5d1c7bffb72e1b8d5b906",
+      "mri_sha256": "cfb0c253bc85d18a79a4139a6900c965164931661293f21643e2c2c5b460be4e",
+      "pair_sha256": "3c9940709f2334a1c4a1702a8d0b657e4a11d794b28d0944fe8bdf20c710ff1a"
+    },
+    {
+      "case_id": "TRAIN_31",
+      "split": "development",
+      "case_uid": 31,
+      "source_ct": "Train/CT/31.jpg",
+      "source_mri": "Train/MRI/31.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "430188600e61aa388486efeee60badb45f82885ebbea1366cf86ece59825bea4",
+      "mri_sha256": "1aad01055d1d73c18f2965886ae2fafe9b3ccf1197d41edad76db7314d1ac84f",
+      "pair_sha256": "2dcd2bcc3a022bc39dbcd1486a825e5547f059dcc6b152f7609bb01ce66e79ab"
+    },
+    {
+      "case_id": "TRAIN_32",
+      "split": "development",
+      "case_uid": 32,
+      "source_ct": "Train/CT/32.jpg",
+      "source_mri": "Train/MRI/32.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "5e00a3398b9501a14d0ce8b07f3b173710ed56a3c609cdecd895fdb23751acb5",
+      "mri_sha256": "ca157799ff6808b0f4fafa5f2e3dffbc98965777d5390f1516846bf93095029b",
+      "pair_sha256": "ec1ba6520166d64b5079a3cb5d33807bf8d11e35887514e6bdd9e6d001bc4eac"
+    },
+    {
+      "case_id": "TRAIN_33",
+      "split": "development",
+      "case_uid": 33,
+      "source_ct": "Train/CT/33.jpg",
+      "source_mri": "Train/MRI/33.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "323025aef583005d20ef48d4a3a40a2b1ebf4d38b5abed37fa87a38e7f8fa0f9",
+      "mri_sha256": "68d53311ef23537322b04c5fdf8da68882d620c085248cdc2ed7c4c4c65451ef",
+      "pair_sha256": "7fb08c48dc315e8cd1b62f5499fc77245f355b5b933f55fd961136a6719538e8"
+    },
+    {
+      "case_id": "TRAIN_34",
+      "split": "development",
+      "case_uid": 34,
+      "source_ct": "Train/CT/34.jpg",
+      "source_mri": "Train/MRI/34.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "2d129e94b7846c6431373e3c439d464ceb8111ef6b4cd241cb710cadddf39e11",
+      "mri_sha256": "237b3b9d568b45a9bd2ce40dd46fceccf03232835fcf222d839404d0ab05008a",
+      "pair_sha256": "041dfc20f903b98d057f3e11c0a043c8a9abf4891748513bfe1c23c4686fb5a7"
+    },
+    {
+      "case_id": "TRAIN_35",
+      "split": "development",
+      "case_uid": 35,
+      "source_ct": "Train/CT/35.jpg",
+      "source_mri": "Train/MRI/35.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "a115a550b0c836131f9f0c314f0904416314cfc67d9a085a5b31cbdfb6948c54",
+      "mri_sha256": "8a38ff03d50827c0521dc80047d458ffd6cb39e7f2706970fc8ab7bbf0a74fd7",
+      "pair_sha256": "25661f3b2c60ed61e898906cfe4af810afb40e1d08e736cf6de6930a55a1912f"
+    },
+    {
+      "case_id": "TRAIN_36",
+      "split": "development",
+      "case_uid": 36,
+      "source_ct": "Train/CT/36.jpg",
+      "source_mri": "Train/MRI/36.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "c2e959ee5f75ca9a5f53bd94c29377c44737933e69d493cdcad37ec733c32013",
+      "mri_sha256": "b5af46d7898f34f8f38026a2a10d7391137e1cc36cdd329b0372306afa529d1e",
+      "pair_sha256": "ce1b21b97454cddfd200b7dccfa485f9b004ae802bee5d9d87fc3610a995a7cc"
+    },
+    {
+      "case_id": "TRAIN_37",
+      "split": "development",
+      "case_uid": 37,
+      "source_ct": "Train/CT/37.jpg",
+      "source_mri": "Train/MRI/37.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "b0479bc81730cc2bc698935fc821762f925ebd22e0836f4f9080a56919d0ef0e",
+      "mri_sha256": "10dabc32c6a71bbd7544ea815a9424895d648470d5a81491b7ad2a2592149089",
+      "pair_sha256": "919bb0784b5ea03b46ddf73f765691be9fef8cd0881dc80bc62f5f1968bacf79"
+    },
+    {
+      "case_id": "TRAIN_38",
+      "split": "development",
+      "case_uid": 38,
+      "source_ct": "Train/CT/38.jpg",
+      "source_mri": "Train/MRI/38.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "18b1a03aa370e4334bc9455083a9496ecaf3f2699c20d6241b13413eb20d3bcb",
+      "mri_sha256": "36aa29faabfe6fcf13145bdf05cd18c84d8be2de8f9c6ab22a628ca49eb326a8",
+      "pair_sha256": "09a796a4de0c1c3c1bc9ed9f383959622a11703fd27c9bc19bb1f93b5a7986e5"
+    },
+    {
+      "case_id": "TRAIN_39",
+      "split": "development",
+      "case_uid": 39,
+      "source_ct": "Train/CT/39.jpg",
+      "source_mri": "Train/MRI/39.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "093b7e604c9dab33ca4fba176cbcc2903bf57ea660b635b8d3cc13f89fb374fc",
+      "mri_sha256": "315bb24434101cfc570299ace0a657bef15a0832c59568120f6da44991192f04",
+      "pair_sha256": "80b263b16285815e37e69dd60fbec03d573a47ede6e4224c5f82b3c0df33c9d9"
+    },
+    {
+      "case_id": "TRAIN_40",
+      "split": "development",
+      "case_uid": 40,
+      "source_ct": "Train/CT/40.jpg",
+      "source_mri": "Train/MRI/40.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "06d2738333051e596648cc988e9f3a1c0255280246381582ba285100d4e0155f",
+      "mri_sha256": "d57c691d57571f127fc702d91a770fcd0bee512e1174efcc155180f98ea7ccbb",
+      "pair_sha256": "8da54cbad02aafadbab93b8926d0aa5e1de1a59884e59e5dfee9dbe698fcdf2c"
+    },
+    {
+      "case_id": "TRAIN_41",
+      "split": "development",
+      "case_uid": 41,
+      "source_ct": "Train/CT/41.jpg",
+      "source_mri": "Train/MRI/41.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "5a721f12e07908fb7091288939b46a4591c9e992e67edac2114b95558f44868b",
+      "mri_sha256": "70eadc7ce995b1f03f58aa30bb4c17c5c378dd5b5041e918c3b63cafe119aa50",
+      "pair_sha256": "f56dbdfed2c4d7e911b1e991894ded990d1dd857abab6ce36051a1a338e6bafa"
+    },
+    {
+      "case_id": "TRAIN_42",
+      "split": "development",
+      "case_uid": 42,
+      "source_ct": "Train/CT/42.jpg",
+      "source_mri": "Train/MRI/42.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "9a892b8b52412807fe6cae1c351715d276baea5e03fcb0cd80678dd18cbe2d16",
+      "mri_sha256": "530163e7e5bdaffaa19476771c136eda86678ddcf65ffa1ce7476650912eae37",
+      "pair_sha256": "53130cc02c8be6b3d5767c97d96d077c66238d056899903727e65250cf480532"
+    },
+    {
+      "case_id": "TRAIN_43",
+      "split": "development",
+      "case_uid": 43,
+      "source_ct": "Train/CT/43.jpg",
+      "source_mri": "Train/MRI/43.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "b049c631dc90d60e79a1cb236a183a7dd744a6ee8c3aa362f987a078a1903279",
+      "mri_sha256": "d41046ce9382ea4274ac4310319243202fd92a08e12abae9a7178f6ea5ab35f2",
+      "pair_sha256": "423d1e8f7b93b5af46733ae975ea7db30efe9dbb355833a262bbe1b8fd473472"
+    },
+    {
+      "case_id": "TRAIN_44",
+      "split": "development",
+      "case_uid": 44,
+      "source_ct": "Train/CT/44.jpg",
+      "source_mri": "Train/MRI/44.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "a907c9fc4aa7c5cc4a8b99a736c84a6573d04f8da7f7b24ab3d09b7ae77ac9eb",
+      "mri_sha256": "9b2044872b040f490848821a3957f0c587ca64854a8f7a0fdd8bc1f05e2fe69c",
+      "pair_sha256": "5949806b137b0fc93d4332f923a233316982e6e6118fef941c077ab7675eaa4b"
+    },
+    {
+      "case_id": "TRAIN_45",
+      "split": "development",
+      "case_uid": 45,
+      "source_ct": "Train/CT/45.jpg",
+      "source_mri": "Train/MRI/45.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "2a4d95cc874dd03bd25a12c9ae7930291e63f068a8af5e8e9dbba2062f6c95f0",
+      "mri_sha256": "8521e05c015881235ddf18c9fe2cd08c244493016df5a45e177daab3c2f83590",
+      "pair_sha256": "e222281309bb3f4d94fa4745b4e7b9333ca86cba1772bcfd9e21dc0989dea0ba"
+    },
+    {
+      "case_id": "TRAIN_46",
+      "split": "development",
+      "case_uid": 46,
+      "source_ct": "Train/CT/46.jpg",
+      "source_mri": "Train/MRI/46.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "717c890450a2e77a92eb8cb79cab60cce31210cf53e4836e346bb459c9b74d97",
+      "mri_sha256": "90cce592c3f70703718ccd702f0d6c92c8a5a66740c2ffc2bb2e896907bf9446",
+      "pair_sha256": "463f6be87ae703c8d27b474dc7d8914875c06b55be541028faf51f1c99ff936e"
+    },
+    {
+      "case_id": "TRAIN_47",
+      "split": "development",
+      "case_uid": 47,
+      "source_ct": "Train/CT/47.jpg",
+      "source_mri": "Train/MRI/47.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "3967d6ae39e2d6274b58caf1295ee89f257e025c3320a74165cfcd2c7abdb2e3",
+      "mri_sha256": "46ad225d411b958fc8c8eb5dfc8e39d3e5e7b98fa1ec07be0628c13e9ba8a0dd",
+      "pair_sha256": "042cd1e71ebe0eb1e9fa363d280c393160c102160950710416c151e67477d6ca"
+    },
+    {
+      "case_id": "TRAIN_48",
+      "split": "development",
+      "case_uid": 48,
+      "source_ct": "Train/CT/48.jpg",
+      "source_mri": "Train/MRI/48.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "30ec8ef2560743711480ce09caa3d803277f5425ad6c9fa9535d5662de6ca9c2",
+      "mri_sha256": "519b7098b757fa4c78b867e5bbfca995f43f8930f0eb1d3994937c3f43de1764",
+      "pair_sha256": "87b163966d4a9b192c7b21098d052c695af14d059cea583fe0723a1bb3a00294"
+    },
+    {
+      "case_id": "TRAIN_49",
+      "split": "development",
+      "case_uid": 49,
+      "source_ct": "Train/CT/49.jpg",
+      "source_mri": "Train/MRI/49.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "8d6459c6b8882486411196960da641f3c7b88ce08cbaf5ed126cab235a6c9954",
+      "mri_sha256": "f17f99fd2d2c314570bba653c05e1a8ff635af230330375d3da6d04458c5612b",
+      "pair_sha256": "f8b4d822d55cf571b23df6e5791dddf7b5e5aa89f1d2bb631f9562e00b5fc96d"
+    },
+    {
+      "case_id": "TRAIN_50",
+      "split": "development",
+      "case_uid": 50,
+      "source_ct": "Train/CT/50.jpg",
+      "source_mri": "Train/MRI/50.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "1f42cf9ccd61ce3db81e6bc2042afd10a52ef7280b7ce26591e11e69f8e84cc1",
+      "mri_sha256": "7a33eeeeb3895cb3be95192cd32b385f7f5d26d2e92225a110dc746c43aea672",
+      "pair_sha256": "175d75f94af0f7e4da99cab1bb6d767934e4add99b37cbde965576936416ab1b"
+    },
+    {
+      "case_id": "TEST_01",
+      "split": "test",
+      "case_uid": 101,
+      "source_ct": "Test/CT/01.jpg",
+      "source_mri": "Test/MRI/01.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "97891626acf7234a5cc1d214f1d4faab102429945e54f889b97e45643165ce97",
+      "mri_sha256": "27c578f5de9ef3d8e0d7911f73b633b8a2ee21c0059a5f2d6c2f4fe8d7d88c5b",
+      "pair_sha256": "33cdb5319b5dded78b1103cddf0ea8a329ff8476c04274f19d2e259f9761ca32"
+    },
+    {
+      "case_id": "TEST_02",
+      "split": "test",
+      "case_uid": 102,
+      "source_ct": "Test/CT/02.jpg",
+      "source_mri": "Test/MRI/02.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "91e780ab22c455c6f4cda189c35d38eb4e59a12770ff7c35d671337392db3b6e",
+      "mri_sha256": "a64f4b72795cfc36ae5c861e06f7f50942a73d88e04db5bcffe4214b4bf6ad76",
+      "pair_sha256": "25c5caf4af70f0e765f0dcd3036e974509b05a05e048af449476a7c72d04dd25"
+    },
+    {
+      "case_id": "TEST_03",
+      "split": "test",
+      "case_uid": 103,
+      "source_ct": "Test/CT/03.jpg",
+      "source_mri": "Test/MRI/03.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "c3a9766d589f93f0aa25a1fecb1f4a91b93cf2dc7ee140a40df5591a7a00e03e",
+      "mri_sha256": "fd11fef265336d2bc66354d05b92b55f73a5c23ecfa80dc5d07184294b45913a",
+      "pair_sha256": "d8c0e52241d0d9789a0936f75bd0f1b453d63a0bdbc24a6e22e5d19a08b9fee8"
+    },
+    {
+      "case_id": "TEST_04",
+      "split": "test",
+      "case_uid": 104,
+      "source_ct": "Test/CT/04.jpg",
+      "source_mri": "Test/MRI/04.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "aa2b06b2e000c7068666c1729b3072b51f6b512c37c914673497c40b03274e4b",
+      "mri_sha256": "d41c5388bb210840d341c7bf05af705563f5aef1bc0b62eb390b073b3f720457",
+      "pair_sha256": "04ba586ed9536926146d6f64a8d9080b62c6a8629bf812014773a28418819f29"
+    },
+    {
+      "case_id": "TEST_05",
+      "split": "test",
+      "case_uid": 105,
+      "source_ct": "Test/CT/05.jpg",
+      "source_mri": "Test/MRI/05.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "81e12b6f2c847a0ec134563d66c5275744badabb02ebafab97ef7926e86e9444",
+      "mri_sha256": "55129dec27fe1d9dd866e4c870049dc207b3a8b47423ca707a46c46f336ccaee",
+      "pair_sha256": "494009349f3b03029514992c46733db8fd589b6bcd082511e13b328b6474d321"
+    },
+    {
+      "case_id": "TEST_06",
+      "split": "test",
+      "case_uid": 106,
+      "source_ct": "Test/CT/06.jpg",
+      "source_mri": "Test/MRI/06.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "b57e96f093e9228a9b73c817756e8005a2f33dcee8fece3b7194bef4cca6a8c7",
+      "mri_sha256": "b1fa1c482790df792a534440ce1123691a9d428b496a9e23b53a9d9d18c1fcd4",
+      "pair_sha256": "3b12a85f045a2cb2aaab387c0926c007a9f7d86c983ca824f6cdb6cf67ca483f"
+    },
+    {
+      "case_id": "TEST_07",
+      "split": "test",
+      "case_uid": 107,
+      "source_ct": "Test/CT/07.jpg",
+      "source_mri": "Test/MRI/07.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "5ec205c41b24eadb5c35884ef10c97586a46fa5028df6f1b0ec21897a3cf5559",
+      "mri_sha256": "b927a535d538029cf94a375abd4ab6ca22f3c5ecfee867561ca44b8646f36290",
+      "pair_sha256": "9eff8319837288dedc1666d0246d4a56c82cb1ed29e6d8827d0715c6c1880f37"
+    },
+    {
+      "case_id": "TEST_08",
+      "split": "test",
+      "case_uid": 108,
+      "source_ct": "Test/CT/08.jpg",
+      "source_mri": "Test/MRI/08.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "5ac60579e3e6eebb1cf1455b95bce823a5a1d83e40578cc0ee5d0768997e0da3",
+      "mri_sha256": "12d73eb9c1744c99e33aabcbbaa51f8d982aeef60828de43cb2e11fe902d59d6",
+      "pair_sha256": "f3e2c07905fa2d63c4f30fce6c13c315f19175bdd9c64ddb7629ea9c24fd1821"
+    },
+    {
+      "case_id": "TEST_09",
+      "split": "test",
+      "case_uid": 109,
+      "source_ct": "Test/CT/09.jpg",
+      "source_mri": "Test/MRI/09.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "352e3bc2beac1e3a416959091610d505aa8d77b521358b81d6780f8ffbe6da6c",
+      "mri_sha256": "4b8c58bf17df7ec694631f95ee7b1884d95d3a28cbfa1c6002b43f2e41e3feff",
+      "pair_sha256": "b91e0605f4ad39b3cb64ef3452c48710d938c83c00c858e5fa4baa6c85a9c65e"
+    },
+    {
+      "case_id": "TEST_10",
+      "split": "test",
+      "case_uid": 110,
+      "source_ct": "Test/CT/10.jpg",
+      "source_mri": "Test/MRI/10.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "1bef4e9100c11b0a44f7154ca6261cacbff71eff8e826903d71b54fd3420415f",
+      "mri_sha256": "5628bf3a55bd18b6e1f8ace7109b13369f629dab2ed7b83fd54c17120e24c657",
+      "pair_sha256": "75234f68274018a4b9b47485aae31cf5feb16cce15c715db3059acdc16dbc4cb"
+    },
+    {
+      "case_id": "TEST_11",
+      "split": "test",
+      "case_uid": 111,
+      "source_ct": "Test/CT/11.jpg",
+      "source_mri": "Test/MRI/11.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "6606068a63fd7ec21d32e1330d7b694ba4c4bafc732d7d86c239827578332933",
+      "mri_sha256": "ed96b431b23f36944a76fa6dcaf09339a89e81c196a0eabbebb018e198dd8672",
+      "pair_sha256": "64ad98eda41be4fce585ccffde119bc6b7cc5265229da0f2ef90b1bbda634582"
+    },
+    {
+      "case_id": "TEST_12",
+      "split": "test",
+      "case_uid": 112,
+      "source_ct": "Test/CT/12.jpg",
+      "source_mri": "Test/MRI/12.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "a31af6b4ed407703dc5ebb66921b9eb800ffaf55bdf5f307c338bf0705dacd95",
+      "mri_sha256": "b46f6df2565bbc3e25a7cde4d8e797540900fa63b1ec44d7b9a0abfde97daac8",
+      "pair_sha256": "e5898167df47b6e042653296db33a9af6bfa20e2d67bc7af8cc05eb9f792d235"
+    },
+    {
+      "case_id": "TEST_13",
+      "split": "test",
+      "case_uid": 113,
+      "source_ct": "Test/CT/13.jpg",
+      "source_mri": "Test/MRI/13.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "8c742881ee3c14c0dba0c570da2885c7db6dc29da66d210a1162c708459753b6",
+      "mri_sha256": "d7e52d26d9f86d415b3d262c6fe2da75572807281a44239430d478614f658465",
+      "pair_sha256": "c2a2a70faa6c0866b589e20d3b79855c2c13a0a9f4ba9bb77847319c4ba9af47"
+    },
+    {
+      "case_id": "TEST_14",
+      "split": "test",
+      "case_uid": 114,
+      "source_ct": "Test/CT/14.jpg",
+      "source_mri": "Test/MRI/14.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "8f476e42d522ba4532697dfb76e7ab55b710f6bc10bd685bf079930316a320c8",
+      "mri_sha256": "ac84f3d1d6556571050f5330a8aa99098e49d0fb4c7255b41439091f1b158a84",
+      "pair_sha256": "432f30dd8e1be4206131ca85e98a5885ab62e10d8e5d554ca7b292af4aa51017"
+    },
+    {
+      "case_id": "TEST_15",
+      "split": "test",
+      "case_uid": 115,
+      "source_ct": "Test/CT/15.jpg",
+      "source_mri": "Test/MRI/15.jpg",
+      "shape": [
+        256,
+        256
+      ],
+      "ct_sha256": "33d32a43d694700d7f1caa84c8a128e4f58fb80256ef5fa7ba428928b642a2da",
+      "mri_sha256": "c1753c45c390de9086cb0c9ea41466eb4b45ef6e706caaa392ea286a8b1daaf5",
+      "pair_sha256": "f0370b1556554195700f2a32ee61e7e58476641699f284f808da6df35498f847"
+    }
+  ]
+}

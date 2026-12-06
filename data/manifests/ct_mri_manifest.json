@@ -1,0 +1,1022 @@
+{
+  "dataset": "Zenodo_17486320_Head_CT_MRI",
+  "provenance": "https://zenodo.org/records/17486320 (Paired Head CT-MRI Dataset, Sun Yat-sen Univ.)",
+  "included": [
+    {
+      "case_id": "cerebrovascular-disease__sub-01",
+      "uid": 1,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-01.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9708,
+      "mid_slice_nmi": 0.3311,
+      "slices": [
+        122,
+        171,
+        220
+      ],
+      "ref_shape": [
+        439,
+        439,
+        376
+      ],
+      "mov_shape": [
+        439,
+        439,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-02",
+      "uid": 2,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-02.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.967,
+      "mid_slice_nmi": 0.3551,
+      "slices": [
+        108,
+        150,
+        192
+      ],
+      "ref_shape": [
+        440,
+        440,
+        302
+      ],
+      "mov_shape": [
+        440,
+        440,
+        302
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-03",
+      "uid": 3,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-03.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.97,
+      "mid_slice_nmi": 0.328,
+      "slices": [
+        113,
+        158,
+        203
+      ],
+      "ref_shape": [
+        440,
+        440,
+        376
+      ],
+      "mov_shape": [
+        440,
+        440,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-04",
+      "uid": 4,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-04.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9637,
+      "mid_slice_nmi": 0.315,
+      "slices": [
+        121,
+        170,
+        218
+      ],
+      "ref_shape": [
+        447,
+        447,
+        376
+      ],
+      "mov_shape": [
+        447,
+        447,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-05",
+      "uid": 5,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-05.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9688,
+      "mid_slice_nmi": 0.3515,
+      "slices": [
+        118,
+        164,
+        210
+      ],
+      "ref_shape": [
+        440,
+        440,
+        376
+      ],
+      "mov_shape": [
+        440,
+        440,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-06",
+      "uid": 6,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-06.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9645,
+      "mid_slice_nmi": 0.3686,
+      "slices": [
+        118,
+        165,
+        212
+      ],
+      "ref_shape": [
+        436,
+        436,
+        376
+      ],
+      "mov_shape": [
+        436,
+        436,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-07",
+      "uid": 7,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-07.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9694,
+      "mid_slice_nmi": 0.3403,
+      "slices": [
+        108,
+        150,
+        193
+      ],
+      "ref_shape": [
+        440,
+        440,
+        302
+      ],
+      "mov_shape": [
+        440,
+        440,
+        302
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-08",
+      "uid": 8,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-08.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9662,
+      "mid_slice_nmi": 0.3696,
+      "slices": [
+        114,
+        164,
+        213
+      ],
+      "ref_shape": [
+        507,
+        507,
+        376
+      ],
+      "mov_shape": [
+        507,
+        507,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-09",
+      "uid": 9,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-09.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9659,
+      "mid_slice_nmi": 0.368,
+      "slices": [
+        114,
+        158,
+        203
+      ],
+      "ref_shape": [
+        391,
+        391,
+        341
+      ],
+      "mov_shape": [
+        391,
+        391,
+        341
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-10",
+      "uid": 10,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-10.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9685,
+      "mid_slice_nmi": 0.3003,
+      "slices": [
+        114,
+        160,
+        205
+      ],
+      "ref_shape": [
+        416,
+        416,
+        320
+      ],
+      "mov_shape": [
+        416,
+        416,
+        320
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-11",
+      "uid": 11,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-11.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9654,
+      "mid_slice_nmi": 0.3744,
+      "slices": [
+        116,
+        162,
+        207
+      ],
+      "ref_shape": [
+        423,
+        423,
+        341
+      ],
+      "mov_shape": [
+        423,
+        423,
+        341
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-12",
+      "uid": 12,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-12.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9678,
+      "mid_slice_nmi": 0.3364,
+      "slices": [
+        113,
+        157,
+        201
+      ],
+      "ref_shape": [
+        442,
+        442,
+        376
+      ],
+      "mov_shape": [
+        442,
+        442,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-13",
+      "uid": 13,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-13.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9625,
+      "mid_slice_nmi": 0.3385,
+      "slices": [
+        115,
+        160,
+        205
+      ],
+      "ref_shape": [
+        404,
+        404,
+        376
+      ],
+      "mov_shape": [
+        404,
+        404,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-14",
+      "uid": 14,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-14.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9629,
+      "mid_slice_nmi": 0.347,
+      "slices": [
+        120,
+        168,
+        215
+      ],
+      "ref_shape": [
+        440,
+        440,
+        376
+      ],
+      "mov_shape": [
+        440,
+        440,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-15",
+      "uid": 15,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-15.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.974,
+      "mid_slice_nmi": 0.3017,
+      "slices": [
+        122,
+        170,
+        219
+      ],
+      "ref_shape": [
+        440,
+        440,
+        376
+      ],
+      "mov_shape": [
+        440,
+        440,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-16",
+      "uid": 16,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-16.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9729,
+      "mid_slice_nmi": 0.3059,
+      "slices": [
+        120,
+        168,
+        215
+      ],
+      "ref_shape": [
+        439,
+        439,
+        376
+      ],
+      "mov_shape": [
+        439,
+        439,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-17",
+      "uid": 17,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-17.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9679,
+      "mid_slice_nmi": 0.2939,
+      "slices": [
+        115,
+        161,
+        207
+      ],
+      "ref_shape": [
+        389,
+        389,
+        376
+      ],
+      "mov_shape": [
+        389,
+        389,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-18",
+      "uid": 18,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-18.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.971,
+      "mid_slice_nmi": 0.3211,
+      "slices": [
+        113,
+        158,
+        203
+      ],
+      "ref_shape": [
+        384,
+        384,
+        376
+      ],
+      "mov_shape": [
+        384,
+        384,
+        376
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-19",
+      "uid": 19,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-19.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9714,
+      "mid_slice_nmi": 0.3159,
+      "slices": [
+        108,
+        150,
+        193
+      ],
+      "ref_shape": [
+        391,
+        391,
+        302
+      ],
+      "mov_shape": [
+        391,
+        391,
+        302
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "cerebrovascular-disease__sub-20",
+      "uid": 20,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/cerebrovascular-disease__sub-20.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9696,
+      "mid_slice_nmi": 0.3072,
+      "slices": [
+        115,
+        160,
+        205
+      ],
+      "ref_shape": [
+        439,
+        439,
+        381
+      ],
+      "mov_shape": [
+        439,
+        439,
+        381
+      ],
+      "pathology_group": "cerebrovascular-disease",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-01",
+      "uid": 21,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-01.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9681,
+      "mid_slice_nmi": 0.2979,
+      "slices": [
+        122,
+        170,
+        218
+      ],
+      "ref_shape": [
+        440,
+        440,
+        341
+      ],
+      "mov_shape": [
+        440,
+        440,
+        341
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-02",
+      "uid": 22,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-02.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9611,
+      "mid_slice_nmi": 0.3257,
+      "slices": [
+        108,
+        150,
+        193
+      ],
+      "ref_shape": [
+        439,
+        439,
+        302
+      ],
+      "mov_shape": [
+        439,
+        439,
+        302
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-03",
+      "uid": 23,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-03.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9591,
+      "mid_slice_nmi": 0.4124,
+      "slices": [
+        121,
+        169,
+        217
+      ],
+      "ref_shape": [
+        500,
+        500,
+        339
+      ],
+      "mov_shape": [
+        500,
+        500,
+        339
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-04",
+      "uid": 24,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-04.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.975,
+      "mid_slice_nmi": 0.3423,
+      "slices": [
+        118,
+        164,
+        211
+      ],
+      "ref_shape": [
+        439,
+        439,
+        341
+      ],
+      "mov_shape": [
+        439,
+        439,
+        341
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-05",
+      "uid": 25,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-05.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9685,
+      "mid_slice_nmi": 0.3105,
+      "slices": [
+        115,
+        160,
+        205
+      ],
+      "ref_shape": [
+        404,
+        404,
+        321
+      ],
+      "mov_shape": [
+        404,
+        404,
+        321
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-06",
+      "uid": 26,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-06.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9698,
+      "mid_slice_nmi": 0.3138,
+      "slices": [
+        122,
+        170,
+        218
+      ],
+      "ref_shape": [
+        439,
+        439,
+        361
+      ],
+      "mov_shape": [
+        439,
+        439,
+        361
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-07",
+      "uid": 27,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-07.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9608,
+      "mid_slice_nmi": 0.3441,
+      "slices": [
+        114,
+        160,
+        205
+      ],
+      "ref_shape": [
+        439,
+        439,
+        381
+      ],
+      "mov_shape": [
+        439,
+        439,
+        381
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-08",
+      "uid": 28,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-08.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9687,
+      "mid_slice_nmi": 0.3724,
+      "slices": [
+        116,
+        162,
+        207
+      ],
+      "ref_shape": [
+        440,
+        440,
+        341
+      ],
+      "mov_shape": [
+        440,
+        440,
+        341
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-09",
+      "uid": 29,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-09.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9709,
+      "mid_slice_nmi": 0.3172,
+      "slices": [
+        119,
+        166,
+        212
+      ],
+      "ref_shape": [
+        440,
+        440,
+        381
+      ],
+      "mov_shape": [
+        440,
+        440,
+        381
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-10",
+      "uid": 30,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-10.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9684,
+      "mid_slice_nmi": 0.3376,
+      "slices": [
+        114,
+        160,
+        205
+      ],
+      "ref_shape": [
+        414,
+        414,
+        321
+      ],
+      "mov_shape": [
+        414,
+        414,
+        321
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-11",
+      "uid": 31,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-11.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9641,
+      "mid_slice_nmi": 0.4149,
+      "slices": [
+        107,
+        149,
+        191
+      ],
+      "ref_shape": [
+        500,
+        500,
+        299
+      ],
+      "mov_shape": [
+        500,
+        500,
+        299
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-12",
+      "uid": 32,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-12.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9698,
+      "mid_slice_nmi": 0.3473,
+      "slices": [
+        109,
+        156,
+        203
+      ],
+      "ref_shape": [
+        477,
+        477,
+        341
+      ],
+      "mov_shape": [
+        477,
+        477,
+        341
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-13",
+      "uid": 33,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-13.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9685,
+      "mid_slice_nmi": 0.3332,
+      "slices": [
+        121,
+        169,
+        217
+      ],
+      "ref_shape": [
+        444,
+        444,
+        381
+      ],
+      "mov_shape": [
+        444,
+        444,
+        381
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-14",
+      "uid": 34,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-14.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9726,
+      "mid_slice_nmi": 0.3746,
+      "slices": [
+        118,
+        164,
+        210
+      ],
+      "ref_shape": [
+        440,
+        440,
+        381
+      ],
+      "mov_shape": [
+        440,
+        440,
+        381
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    },
+    {
+      "case_id": "vestibular-schwannoma__sub-15",
+      "uid": 35,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ct_mri/vestibular-schwannoma__sub-15.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.9715,
+      "mid_slice_nmi": 0.343,
+      "slices": [
+        116,
+        162,
+        208
+      ],
+      "ref_shape": [
+        439,
+        439,
+        381
+      ],
+      "mov_shape": [
+        439,
+        439,
+        381
+      ],
+      "pathology_group": "vestibular-schwannoma",
+      "modalities": [
+        "CT",
+        "MRI"
+      ]
+    }
+  ],
+  "excluded": []
+}

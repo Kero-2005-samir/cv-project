@@ -1,0 +1,94 @@
+% Auto-generated Phase 1.5 LaTeX tables from verified CSV/JSON files
+
+\begin{table*}[t]
+\centering
+\caption{Reconciled Phase 1.5 Detail-Branch Ablations on Both Benchmarks (Clean-Reference $Q^{AB/F}$, 1/6 Condition Weight)}
+\begin{tabular}{llcccc}
+\toprule
+Benchmark & Variant & Held-out $Q^{AB/F}$ & $\Delta$ vs. Fixed (\%) & NMI & Win/Loss \\
+\midrule
+Harvard CT/MRI & Patel Fixed ($\alpha=0.0$) & 0.264175 & 0.00\% & -- & -- \\
+Harvard CT/MRI & GF-Ridge (Paper Coarse Grid) & 0.284739 & +7.78\% & -- & -- \\
+Harvard CT/MRI & Dev-Selected Fixed $\kappa$ (Gate) ($\kappa^*=2.0$) & 0.275220 & +4.18\% & 0.2919 & 12/3 \\
+Harvard CT/MRI & Dev-Selected Fixed $\kappa$ (No Gate) ($\kappa^*=1.0$) & 0.269899 & +2.17\% & 0.2715 & 12/3 \\
+Harvard CT/MRI & GFR\_frozen\_inference\_nogate & 0.281524 & +6.57\% & 0.3102 & 12/3 \\
+Harvard CT/MRI & GFR\_retrained\_and\_tested\_nogate & 0.283709 & +7.39\% & 0.3036 & 14/1 \\
+\midrule
+BraTS T1w/T2w & Patel Fixed ($\alpha=0.0$) & 0.382428 & 0.00\% & -- & -- \\
+BraTS T1w/T2w & GF-Ridge (Paper Coarse Grid) & 0.425181 & +11.18\% & -- & -- \\
+BraTS T1w/T2w & Dev-Selected Fixed $\kappa$ (Gate) ($\kappa^*=4.0$) & 0.419163 & +9.61\% & 0.4405 & 12/0 \\
+BraTS T1w/T2w & Dev-Selected Fixed $\kappa$ (No Gate) ($\kappa^*=2.0$) & 0.415715 & +8.70\% & 0.4176 & 12/0 \\
+BraTS T1w/T2w & GFR\_frozen\_inference\_nogate & 0.423752 & +10.81\% & 0.4445 & 12/0 \\
+BraTS T1w/T2w & GFR\_retrained\_and\_tested\_nogate & 0.428924 & +12.16\% & 0.4276 & 12/0 \\
+\midrule
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Phase B Base-Selector Necessity Test Holding GF-Ridge Detail Branch Identical}
+\begin{tabular}{llcccc}
+\toprule
+Benchmark & Base Selector & $Q^{AB/F}$ & Clean $Q^{AB/F}$ & $\Delta$ vs. IFS [95\% CI] & NMI \\
+\midrule
+Harvard & ifs\_alpha0 & 0.284739 & 0.3521 & +0.00000 [+0.00000, +0.00000] & 0.2925 \\
+Harvard & local\_energy & 0.499567 & 0.5751 & +0.21483 [+0.16432, +0.27685] & 0.3398 \\
+Harvard & local\_variance & 0.551933 & 0.6316 & +0.26719 [+0.22737, +0.31641] & 0.3021 \\
+Harvard & average & 0.390919 & 0.5313 & +0.10618 [+0.07656, +0.14014] & 0.2998 \\
+Harvard & max\_abs & 0.495400 & 0.5754 & +0.21066 [+0.16042, +0.27249] & 0.3432 \\
+Harvard & gff\_saliency\_weighted & 0.399701 & 0.5435 & +0.11496 [+0.08289, +0.15362] & 0.2926 \\
+Harvard & gff\_saliency\_wta & 0.422261 & 0.5151 & +0.13752 [+0.10311, +0.18293] & 0.3142 \\
+\midrule
+BraTS & ifs\_alpha0 & 0.425181 & 0.5156 & +0.00000 [+0.00000, +0.00000] & 0.4158 \\
+BraTS & local\_energy & 0.491817 & 0.5483 & +0.06664 [+0.03335, +0.10381] & 0.3992 \\
+BraTS & local\_variance & 0.519403 & 0.5931 & +0.09422 [+0.06721, +0.12357] & 0.3776 \\
+BraTS & average & 0.391840 & 0.4622 & -0.03334 [-0.05524, -0.00896] & 0.3730 \\
+BraTS & max\_abs & 0.490892 & 0.5487 & +0.06571 [+0.03277, +0.10252] & 0.4007 \\
+BraTS & gff\_saliency\_weighted & 0.412362 & 0.5178 & -0.01282 [-0.03346, +0.00963] & 0.3745 \\
+BraTS & gff\_saliency\_wta & 0.477050 & 0.5986 & +0.05187 [+0.03022, +0.07664] & 0.3985 \\
+\midrule
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\caption{Phase C External Baselines and Denoise-then-Fuse Comparators (Clean-Reference $Q^{AB/F}$)}
+\begin{tabular}{llccccc}
+\toprule
+Benchmark & Method & $Q^{AB/F}$ & Clean $Q^{AB/F}$ & $\Delta$ vs. GF-Ridge & NMI & Latency (ms) \\
+\midrule
+Harvard & Patel\_tuned\_fixed (ref) & 0.264175 & 0.3533 & -0.02056 (-7.22\%) & 0.2170 & 13.3 \\
+Harvard & GF-Ridge (paper ref) & 0.284739 & 0.3521 & +0.00000 (+0.00\%) & 0.2925 & 21.1 \\
+Harvard & Gaussian(s=1.0)+Patel & 0.191500 & 0.2188 & -0.09324 (-32.74\%) & 0.3200 & 23.9 \\
+Harvard & Gaussian\_gated(s=1.0)+Patel & 0.217450 & 0.3533 & -0.06729 (-23.63\%) & 0.3188 & 18.0 \\
+Harvard & Median(3x3)+Patel & 0.238300 & 0.2808 & -0.04644 (-16.31\%) & 0.2880 & 37.4 \\
+Harvard & Median\_gated(3x3)+Patel & 0.253072 & 0.3533 & -0.03167 (-11.12\%) & 0.2892 & 37.5 \\
+Harvard & Bilateral(r=4,sr=0.1)+Patel & 0.248544 & 0.2797 & -0.03620 (-12.71\%) & 0.2860 & 122.4 \\
+Harvard & Bilateral\_gated+Patel & 0.261169 & 0.3533 & -0.02357 (-8.28\%) & 0.2860 & 150.0 \\
+Harvard & NLM(h=0.03)+Patel & 0.263980 & 0.3230 & -0.02076 (-7.29\%) & 0.2456 & 463.2 \\
+Harvard & NLM\_blind\_gated+Patel & 0.286247 & 0.3533 & +0.00151 (+0.53\%) & 0.2940 & 410.1 \\
+Harvard & BM3D\_blind+Patel & 0.300031 & 0.3522 & +0.01529 (+5.37\%) & 0.3452 & 5715.8 \\
+Harvard & BM3D\_blind\_gated+Patel & 0.289322 & 0.3533 & +0.00458 (+1.61\%) & 0.2804 & 6130.0 \\
+Harvard & GFF\_original (Li 2013) & 0.444947 & 0.5852 & +0.16021 (+56.27\%) & 0.2401 & 90.8 \\
+Harvard & GFF\_fixed\_eps(dev=0.0001) & 0.403417 & 0.5372 & +0.11868 (+41.68\%) & 0.2308 & 47.5 \\
+\midrule
+BraTS & Patel\_tuned\_fixed (ref) & 0.382428 & 0.5158 & -0.04275 (-10.05\%) & 0.3049 & 9.3 \\
+BraTS & GF-Ridge (paper ref) & 0.425181 & 0.5156 & +0.00000 (+0.00\%) & 0.4158 & 23.5 \\
+BraTS & Gaussian(s=1.0)+Patel & 0.307928 & 0.3637 & -0.11725 (-27.58\%) & 0.4227 & 11.6 \\
+BraTS & Gaussian\_gated(s=1.0)+Patel & 0.344219 & 0.5158 & -0.08096 (-19.04\%) & 0.4178 & 9.4 \\
+BraTS & Median(3x3)+Patel & 0.371532 & 0.4392 & -0.05365 (-12.62\%) & 0.3891 & 28.2 \\
+BraTS & Median\_gated(3x3)+Patel & 0.387541 & 0.5158 & -0.03764 (-8.85\%) & 0.3866 & 26.6 \\
+BraTS & Bilateral(r=4,sr=0.1)+Patel & 0.381320 & 0.4493 & -0.04386 (-10.32\%) & 0.3919 & 123.6 \\
+BraTS & Bilateral\_gated+Patel & 0.392852 & 0.5158 & -0.03233 (-7.60\%) & 0.3862 & 96.5 \\
+BraTS & NLM(h=0.03)+Patel & 0.383052 & 0.4944 & -0.04213 (-9.91\%) & 0.3452 & 264.1 \\
+BraTS & NLM\_blind\_gated+Patel & 0.414413 & 0.5158 & -0.01077 (-2.53\%) & 0.3901 & 280.0 \\
+BraTS & BM3D\_blind+Patel & 0.428947 & 0.5158 & +0.00377 (+0.89\%) & 0.4701 & 4603.9 \\
+BraTS & BM3D\_blind\_gated+Patel & 0.402966 & 0.5158 & -0.02221 (-5.22\%) & 0.3680 & 4100.0 \\
+BraTS & GFF\_original (Li 2013) & 0.453789 & 0.6422 & +0.02861 (+6.73\%) & 0.3011 & 20.3 \\
+BraTS & GFF\_fixed\_eps(dev=0.0001) & 0.403257 & 0.5232 & -0.02192 (-5.16\%) & 0.2942 & 16.3 \\
+\midrule
+\bottomrule
+\end{tabular}
+\end{table*}

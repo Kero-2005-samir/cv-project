@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.DS_Store
+Thumbs.db
+*.pth
+*.pt
+*.ckpt
+*.nii
+*.nii.gz
+*.zip
+*.rar

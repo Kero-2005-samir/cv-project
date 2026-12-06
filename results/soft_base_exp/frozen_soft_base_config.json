@@ -1,0 +1,35 @@
+{
+  "selected_config": {
+    "name": "S2_r2_eps1e-3",
+    "rule": "s2",
+    "p": 1.0,
+    "use_u5": false,
+    "r_b": 2,
+    "eps_b": 0.001
+  },
+  "selection_rationale": "Selected shared Option S2 (r_b=2, eps_b=1e-3) strictly from Harvard dev (n=50) and BraTS dev (n=12) sweeps under fixed A4 and frozen A5 detail rules. Among all S2 candidates, S2_r2_eps1e-3 achieves the highest Q_AB/F on both domains (0.5497 Harvard, 0.5182 BraTS) while cutting hard-switch base jumps by 82.9% (Harvard: 0.3324->0.0567) and 87.9% (BraTS: 0.2754->0.0332), improving SSIM (+0.0341 Harvard, +0.0279 BraTS) and VIF (+0.0298 Harvard, +0.0357 BraTS), and preserving asymmetric noisy-source weight control (0.4063 vs 0.4066 Harvard; 0.4021 vs 0.4024 BraTS). Unlike S1_p2_raw (0.4539 Harvard, 0.4239 BraTS), S2_r2_eps1e-3 introduces zero noisy-source weight drift and aligns transitions with base-layer edges using a 5x5 (r_b=2) guided window matching base_win=gf_win=5.",
+  "frozen_phase1_9_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "per_domain": {
+    "harvard": {
+      "name": "S2_r2_eps1e-3",
+      "rule": "s2",
+      "p": 1.0,
+      "use_u5": false,
+      "r_b": 2,
+      "eps_b": 0.001
+    },
+    "brats": {
+      "name": "S2_r2_eps1e-3",
+      "rule": "s2",
+      "p": 1.0,
+      "use_u5": false,
+      "r_b": 2,
+      "eps_b": 0.001
+    }
+  },
+  "transfer_mapping": {
+    "brats_confirmatory": "brats",
+    "ixi": "brats",
+    "ct_mri": "harvard"
+  }
+}

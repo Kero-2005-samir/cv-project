@@ -1,0 +1,31 @@
+{
+  "device": "Tesla T4",
+  "cuda_available": true,
+  "torch_version": "2.11.0+cu130",
+  "per_cohort": [
+    {
+      "dataset": "ixi",
+      "n_subjects": 35,
+      "n_pairs": 1260,
+      "wall_total_sec": 1868.125712407,
+      "nlm_gate_mean_ms": 305.18126831428833,
+      "nlm_gate_median_ms": 322.6642355000422,
+      "swinfusion_gpu_mean_ms": 1123.690099465077,
+      "swinfusion_gpu_median_ms": 1103.4273655000675,
+      "combined_mean_ms": 1428.8713677793653,
+      "combined_median_ms": 1432.1036809999441
+    },
+    {
+      "dataset": "ct_mri",
+      "n_subjects": 35,
+      "n_pairs": 1470,
+      "wall_total_sec": 2122.4842922000003,
+      "nlm_gate_mean_ms": 307.64521955101947,
+      "nlm_gate_median_ms": 324.61874849991545,
+      "swinfusion_gpu_mean_ms": 1083.916445137415,
+      "swinfusion_gpu_median_ms": 1064.4132059999265,
+      "combined_mean_ms": 1391.5616646884346,
+      "combined_median_ms": 1396.5708494995397
+    }
+  ]
+}

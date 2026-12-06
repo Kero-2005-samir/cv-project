@@ -1,0 +1,882 @@
+{
+  "dataset": "IXI_T1_T2",
+  "provenance": "https://brain-development.org/ixi-dataset/ (IXI-T1.tar & IXI-T2.tar, CC BY-SA 3.0)",
+  "included": [
+    {
+      "case_id": "IXI002",
+      "uid": 2,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI002.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8974,
+      "mid_slice_nmi": 0.3946,
+      "slices": [
+        101,
+        128,
+        156
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI012",
+      "uid": 12,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI012.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.7656,
+      "mid_slice_nmi": 0.3517,
+      "slices": [
+        126,
+        152,
+        177
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        112
+      ],
+      "source_site": "HH"
+    },
+    {
+      "case_id": "IXI013",
+      "uid": 13,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI013.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.7764,
+      "mid_slice_nmi": 0.3798,
+      "slices": [
+        134,
+        157,
+        180
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        116
+      ],
+      "source_site": "HH"
+    },
+    {
+      "case_id": "IXI014",
+      "uid": 14,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI014.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8446,
+      "mid_slice_nmi": 0.379,
+      "slices": [
+        108,
+        131,
+        154
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        28
+      ],
+      "source_site": "HH"
+    },
+    {
+      "case_id": "IXI015",
+      "uid": 15,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI015.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.7981,
+      "mid_slice_nmi": 0.3729,
+      "slices": [
+        112,
+        138,
+        163
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        120
+      ],
+      "source_site": "HH"
+    },
+    {
+      "case_id": "IXI016",
+      "uid": 16,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI016.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.7592,
+      "mid_slice_nmi": 0.4155,
+      "slices": [
+        135,
+        159,
+        183
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        120
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI017",
+      "uid": 17,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI017.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8322,
+      "mid_slice_nmi": 0.439,
+      "slices": [
+        118,
+        142,
+        166
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        125
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI019",
+      "uid": 19,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI019.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8343,
+      "mid_slice_nmi": 0.3809,
+      "slices": [
+        117,
+        144,
+        172
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI020",
+      "uid": 20,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI020.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8365,
+      "mid_slice_nmi": 0.4154,
+      "slices": [
+        106,
+        132,
+        159
+      ],
+      "ref_shape": [
+        140,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        120
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI021",
+      "uid": 21,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI021.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8408,
+      "mid_slice_nmi": 0.422,
+      "slices": [
+        126,
+        154,
+        183
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI022",
+      "uid": 22,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI022.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8385,
+      "mid_slice_nmi": 0.4083,
+      "slices": [
+        119,
+        144,
+        170
+      ],
+      "ref_shape": [
+        140,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI023",
+      "uid": 23,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI023.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8397,
+      "mid_slice_nmi": 0.4495,
+      "slices": [
+        110,
+        134,
+        158
+      ],
+      "ref_shape": [
+        130,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        120
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI024",
+      "uid": 24,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI024.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.85,
+      "mid_slice_nmi": 0.4228,
+      "slices": [
+        107,
+        137,
+        167
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI025",
+      "uid": 25,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI025.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8737,
+      "mid_slice_nmi": 0.4197,
+      "slices": [
+        125,
+        151,
+        177
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI026",
+      "uid": 26,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI026.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8168,
+      "mid_slice_nmi": 0.44,
+      "slices": [
+        124,
+        153,
+        182
+      ],
+      "ref_shape": [
+        130,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        120
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI027",
+      "uid": 27,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI027.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8418,
+      "mid_slice_nmi": 0.4102,
+      "slices": [
+        131,
+        157,
+        183
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI028",
+      "uid": 28,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI028.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8511,
+      "mid_slice_nmi": 0.393,
+      "slices": [
+        107,
+        134,
+        162
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI029",
+      "uid": 29,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI029.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.7985,
+      "mid_slice_nmi": 0.3942,
+      "slices": [
+        126,
+        153,
+        180
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI030",
+      "uid": 30,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI030.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8673,
+      "mid_slice_nmi": 0.4206,
+      "slices": [
+        123,
+        150,
+        176
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI031",
+      "uid": 31,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI031.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8466,
+      "mid_slice_nmi": 0.427,
+      "slices": [
+        130,
+        156,
+        181
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI033",
+      "uid": 33,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI033.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8137,
+      "mid_slice_nmi": 0.3821,
+      "slices": [
+        126,
+        152,
+        177
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        120
+      ],
+      "source_site": "HH"
+    },
+    {
+      "case_id": "IXI034",
+      "uid": 34,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI034.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8266,
+      "mid_slice_nmi": 0.3879,
+      "slices": [
+        115,
+        138,
+        162
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        120
+      ],
+      "source_site": "HH"
+    },
+    {
+      "case_id": "IXI035",
+      "uid": 35,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI035.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8597,
+      "mid_slice_nmi": 0.3292,
+      "slices": [
+        112,
+        140,
+        169
+      ],
+      "ref_shape": [
+        146,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        136
+      ],
+      "source_site": "IOP"
+    },
+    {
+      "case_id": "IXI036",
+      "uid": 36,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI036.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8304,
+      "mid_slice_nmi": 0.3978,
+      "slices": [
+        127,
+        154,
+        181
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI037",
+      "uid": 37,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI037.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8642,
+      "mid_slice_nmi": 0.4317,
+      "slices": [
+        103,
+        130,
+        156
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI038",
+      "uid": 38,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI038.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8719,
+      "mid_slice_nmi": 0.4139,
+      "slices": [
+        112,
+        138,
+        164
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI039",
+      "uid": 39,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI039.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.7924,
+      "mid_slice_nmi": 0.3656,
+      "slices": [
+        128,
+        152,
+        177
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        120
+      ],
+      "source_site": "HH"
+    },
+    {
+      "case_id": "IXI040",
+      "uid": 40,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI040.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8845,
+      "mid_slice_nmi": 0.4132,
+      "slices": [
+        109,
+        137,
+        165
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI041",
+      "uid": 41,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI041.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8432,
+      "mid_slice_nmi": 0.4115,
+      "slices": [
+        121,
+        147,
+        173
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI042",
+      "uid": 42,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI042.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8804,
+      "mid_slice_nmi": 0.4275,
+      "slices": [
+        111,
+        138,
+        164
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI043",
+      "uid": 43,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI043.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8865,
+      "mid_slice_nmi": 0.4355,
+      "slices": [
+        120,
+        146,
+        172
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI044",
+      "uid": 44,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI044.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8495,
+      "mid_slice_nmi": 0.4318,
+      "slices": [
+        103,
+        133,
+        163
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI045",
+      "uid": 45,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI045.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8827,
+      "mid_slice_nmi": 0.4166,
+      "slices": [
+        113,
+        142,
+        170
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI046",
+      "uid": 46,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI046.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8658,
+      "mid_slice_nmi": 0.4479,
+      "slices": [
+        118,
+        144,
+        169
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "Guys"
+    },
+    {
+      "case_id": "IXI048",
+      "uid": 48,
+      "status": "included",
+      "npz_path": "/content/drive/MyDrive/fuzzy_fusion_phase2/preprocessed/ixi/IXI048.npz",
+      "reg_method": "nibabel_affine+SimpleITK_Euler3D_MI",
+      "post_reg_dice": 0.8493,
+      "mid_slice_nmi": 0.3537,
+      "slices": [
+        112,
+        139,
+        166
+      ],
+      "ref_shape": [
+        150,
+        256,
+        256
+      ],
+      "mov_shape": [
+        256,
+        256,
+        130
+      ],
+      "source_site": "HH"
+    }
+  ],
+  "excluded": []
+}

@@ -1,0 +1,57 @@
+paper_quantity,dataset,observed_value,source_file,row_filter,column_or_key
+Patel_IFS_fixed (alpha=0.0) Q_AB/F,Harvard CT/MRI,0.264175,results/phase1_6/harvard_4_metrics_vs_clean.csv,method=Patel_IFS_fixed,qabf
+GF-Ridge (IFS coarse) Q_AB/F,Harvard CT/MRI,0.284739,results/phase1_6/harvard_2_retrain_per_base.csv,base_selector=ifs_alpha0,test_ridge_qabf
+GF-Ridge vs Patel diff,Harvard CT/MRI,0.020564187100336577,results/phase1_6/harvard_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),mean_diff
+GF-Ridge vs Patel rel %,Harvard CT/MRI,7.784305557627731,results/phase1_6/harvard_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),rel_pct
+GF-Ridge vs Patel CI lo,Harvard CT/MRI,0.011894710916034713,results/phase1_6/harvard_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),ci_lo
+GF-Ridge vs Patel CI hi,Harvard CT/MRI,0.028947933274651807,results/phase1_6/harvard_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),ci_hi
+GF-Ridge vs Patel Holm p,Harvard CT/MRI,0.0068359375,results/phase1_6/harvard_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),holm_p
+Dev-selected fixed kappa* (IFS),Harvard CT/MRI,2.0,results/phase1_6/harvard_2_retrain_per_base.csv,base_selector=ifs_alpha0,dev_selected_fixed_k
+Dev-fixed kappa* Q_AB/F (IFS),Harvard CT/MRI,0.27522,results/phase1_6/harvard_2_retrain_per_base.csv,base_selector=ifs_alpha0,test_fixed_qabf
+local_variance + frozen GF-Ridge Q_AB/F,Harvard CT/MRI,0.551933,results/phase1_6/harvard_4_metrics_vs_clean.csv,method=local_variance + GF-Ridge,qabf
+local_variance + retrained coarse Ridge Q_AB/F,Harvard CT/MRI,0.557294,results/phase1_6/harvard_2_retrain_per_base.csv,base_selector=local_variance,test_ridge_qabf
+local_variance dev-selected fixed k* Q_AB/F,Harvard CT/MRI,0.55739,results/phase1_6/harvard_2_retrain_per_base.csv,base_selector=local_variance,test_fixed_qabf
+New_Candidate Q_AB/F (clean ref),Harvard CT/MRI,0.556901,results/phase1_6/harvard_5_candidate_overall.csv,comparator=GFF_original,cand_qabf
+New_Candidate NMI (clean ref),Harvard CT/MRI,0.329135,results/phase1_6/harvard_4_metrics_vs_clean.csv,method=New_Candidate,nmi
+New_Candidate SSIM (clean ref),Harvard CT/MRI,0.295273,results/phase1_6/harvard_4_metrics_vs_clean.csv,method=New_Candidate,ssim
+New_Candidate VIF (clean ref),Harvard CT/MRI,0.146854,results/phase1_6/harvard_4_metrics_vs_clean.csv,method=New_Candidate,vif
+GFF_original Q_AB/F (clean ref),Harvard CT/MRI,0.444947,results/phase1_6/harvard_4_metrics_vs_clean.csv,method=GFF_original,qabf
+GFF_original NMI (clean ref),Harvard CT/MRI,0.249388,results/phase1_6/harvard_4_metrics_vs_clean.csv,method=GFF_original,nmi
+GFF_original VIF (clean ref),Harvard CT/MRI,0.192418,results/phase1_6/harvard_4_metrics_vs_clean.csv,method=GFF_original,vif
+New_Candidate - GFF_original diff,Harvard CT/MRI,0.111954,results/phase1_6/harvard_5_candidate_overall.csv,comparator=GFF_original,delta_qabf
+New_Candidate - GFF_original CI lo,Harvard CT/MRI,0.099856,results/phase1_6/harvard_5_candidate_overall.csv,comparator=GFF_original,ci_qabf_lo
+New_Candidate - GFF_original CI hi,Harvard CT/MRI,0.125516,results/phase1_6/harvard_5_candidate_overall.csv,comparator=GFF_original,ci_qabf_hi
+BM3D_blind+Patel Q_AB/F (Phase 1.5),Harvard CT/MRI,0.300031,results/phase1/harvard_C_baselines.csv,method=BM3D_blind+Patel,qabf
+BM3D_blind+Patel NMI (Phase 1.5),Harvard CT/MRI,0.345243,results/phase1/harvard_C_baselines.csv,method=BM3D_blind+Patel,nmi
+New_Candidate mean CPU ms (1-thread),Harvard CT/MRI,16.188,results/phase1_6/timing_single_thread.json,JSON path,datasets.harvard.end_to_end.New_Candidate (local_variance + ext Ridge).mean_ms
+GF-Ridge mean CPU ms (1-thread),Harvard CT/MRI,19.622,results/phase1_6/timing_single_thread.json,JSON path,datasets.harvard.end_to_end.GF-Ridge (IFS + 11feat Ridge).mean_ms
+GFF_original mean CPU ms (1-thread),Harvard CT/MRI,32.089,results/phase1_6/timing_single_thread.json,JSON path,datasets.harvard.end_to_end.GFF_original (Li 2013).mean_ms
+BM3D_blind+Patel median CPU ms (Phase 1.5),Harvard CT/MRI,5715.8,results/phase1/harvard_C_baselines.csv,method=BM3D_blind+Patel,median_ms
+Patel_IFS_fixed (alpha=0.0) Q_AB/F,BraTS T1w/T2w,0.382428,results/phase1_6/brats_4_metrics_vs_clean.csv,method=Patel_IFS_fixed,qabf
+GF-Ridge (IFS coarse) Q_AB/F,BraTS T1w/T2w,0.425181,results/phase1_6/brats_2_retrain_per_base.csv,base_selector=ifs_alpha0,test_ridge_qabf
+GF-Ridge vs Patel diff,BraTS T1w/T2w,0.04275252722940385,results/phase1_6/brats_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),mean_diff
+GF-Ridge vs Patel rel %,BraTS T1w/T2w,11.17922151476937,results/phase1_6/brats_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),rel_pct
+GF-Ridge vs Patel CI lo,BraTS T1w/T2w,0.03736492720527916,results/phase1_6/brats_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),ci_lo
+GF-Ridge vs Patel CI hi,BraTS T1w/T2w,0.04776182209245258,results/phase1_6/brats_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),ci_hi
+GF-Ridge vs Patel Holm p,BraTS T1w/T2w,0.00927734375,results/phase1_6/brats_1_significance.csv,comparison=1. GF-Ridge vs Patel fixed (a=0),holm_p
+Dev-selected fixed kappa* (IFS),BraTS T1w/T2w,4.0,results/phase1_6/brats_2_retrain_per_base.csv,base_selector=ifs_alpha0,dev_selected_fixed_k
+Dev-fixed kappa* Q_AB/F (IFS),BraTS T1w/T2w,0.419163,results/phase1_6/brats_2_retrain_per_base.csv,base_selector=ifs_alpha0,test_fixed_qabf
+local_variance + frozen GF-Ridge Q_AB/F,BraTS T1w/T2w,0.519403,results/phase1_6/brats_4_metrics_vs_clean.csv,method=local_variance + GF-Ridge,qabf
+local_variance + retrained coarse Ridge Q_AB/F,BraTS T1w/T2w,0.526008,results/phase1_6/brats_2_retrain_per_base.csv,base_selector=local_variance,test_ridge_qabf
+local_variance dev-selected fixed k* Q_AB/F,BraTS T1w/T2w,0.52698,results/phase1_6/brats_2_retrain_per_base.csv,base_selector=local_variance,test_fixed_qabf
+New_Candidate Q_AB/F (clean ref),BraTS T1w/T2w,0.526948,results/phase1_6/brats_5_candidate_overall.csv,comparator=GFF_original,cand_qabf
+New_Candidate NMI (clean ref),BraTS T1w/T2w,0.405721,results/phase1_6/brats_4_metrics_vs_clean.csv,method=New_Candidate,nmi
+New_Candidate SSIM (clean ref),BraTS T1w/T2w,0.221839,results/phase1_6/brats_4_metrics_vs_clean.csv,method=New_Candidate,ssim
+New_Candidate VIF (clean ref),BraTS T1w/T2w,0.196486,results/phase1_6/brats_4_metrics_vs_clean.csv,method=New_Candidate,vif
+GFF_original Q_AB/F (clean ref),BraTS T1w/T2w,0.453789,results/phase1_6/brats_4_metrics_vs_clean.csv,method=GFF_original,qabf
+GFF_original NMI (clean ref),BraTS T1w/T2w,0.317596,results/phase1_6/brats_4_metrics_vs_clean.csv,method=GFF_original,nmi
+GFF_original VIF (clean ref),BraTS T1w/T2w,0.245918,results/phase1_6/brats_4_metrics_vs_clean.csv,method=GFF_original,vif
+New_Candidate - GFF_original diff,BraTS T1w/T2w,0.073159,results/phase1_6/brats_5_candidate_overall.csv,comparator=GFF_original,delta_qabf
+New_Candidate - GFF_original CI lo,BraTS T1w/T2w,0.064054,results/phase1_6/brats_5_candidate_overall.csv,comparator=GFF_original,ci_qabf_lo
+New_Candidate - GFF_original CI hi,BraTS T1w/T2w,0.083432,results/phase1_6/brats_5_candidate_overall.csv,comparator=GFF_original,ci_qabf_hi
+BM3D_blind+Patel Q_AB/F (Phase 1.5),BraTS T1w/T2w,0.428947,results/phase1/brats_C_baselines.csv,method=BM3D_blind+Patel,qabf
+BM3D_blind+Patel NMI (Phase 1.5),BraTS T1w/T2w,0.470051,results/phase1/brats_C_baselines.csv,method=BM3D_blind+Patel,nmi
+New_Candidate mean CPU ms (1-thread),BraTS T1w/T2w,9.245,results/phase1_6/timing_single_thread.json,JSON path,datasets.brats.end_to_end.New_Candidate (local_variance + ext Ridge).mean_ms
+GF-Ridge mean CPU ms (1-thread),BraTS T1w/T2w,10.431,results/phase1_6/timing_single_thread.json,JSON path,datasets.brats.end_to_end.GF-Ridge (IFS + 11feat Ridge).mean_ms
+GFF_original mean CPU ms (1-thread),BraTS T1w/T2w,21.814,results/phase1_6/timing_single_thread.json,JSON path,datasets.brats.end_to_end.GFF_original (Li 2013).mean_ms
+BM3D_blind+Patel median CPU ms (Phase 1.5),BraTS T1w/T2w,4603.95,results/phase1/brats_C_baselines.csv,method=BM3D_blind+Patel,median_ms

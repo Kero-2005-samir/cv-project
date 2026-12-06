@@ -1,0 +1,11 @@
+method,condition,noisy_weight_mean,noisy_frac_gt_0.5,nmi_clean_src,nmi_noisy_src
+B0_IFS,CT_high,0.2371,0.2371,0.3606,0.2762
+B0_IFS,MRI_high,0.2793,0.2793,0.3599,0.2668
+B1_LV,CT_high,0.7799,0.7799,0.2648,0.275
+B1_LV,MRI_high,0.8178,0.8178,0.2908,0.2622
+B2_NoiseCorrected_LV,CT_high,0.3977,0.1653,0.3304,0.2651
+B2_NoiseCorrected_LV,MRI_high,0.4324,0.1856,0.3591,0.2538
+B3_NoiseNormalized_LV,CT_high,0.4708,0.4708,0.3673,0.2062
+B3_NoiseNormalized_LV,MRI_high,0.4974,0.4974,0.3944,0.2044
+B4_NoiseAware_Soft,CT_high,0.4173,0.1329,0.3176,0.2599
+B4_NoiseAware_Soft,MRI_high,0.4271,0.1273,0.3546,0.238

@@ -1,0 +1,9 @@
+# Optional GPU / Deep Learning Comparator Dependencies (Phase 3B)
+# Install PyTorch/torchvision matching your CUDA runtime, then install this file:
+#   pip install -r requirements-gpu.txt
+torch>=2.1.0
+torchvision>=0.16.0
+timm>=0.9.0
+einops>=0.7.0
+kornia>=0.7.0
+opencv-python-headless>=4.8.0

@@ -1,0 +1,4 @@
+variant,qabf,nmi,delta_vs_fixed,pct_vs_fixed,ci_lo,ci_hi,delta_vs_gfr,better_vs_fixed,worse_vs_fixed
+GFR_with_gate (paper),0.284739,0.292466,0.020564,7.784,0.011895,0.028948,0.0,14,1
+GFR_frozen_inference_nogate,0.281524,0.310156,0.017349,6.567,0.007237,0.027386,-0.003215,12,3
+GFR_retrained_and_tested_nogate,0.283709,0.303556,0.019534,7.394,0.010085,0.028934,-0.00103,14,1

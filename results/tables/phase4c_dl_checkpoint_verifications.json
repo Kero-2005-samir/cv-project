@@ -1,0 +1,34 @@
+[
+  {
+    "method": "IFCNN_MAX",
+    "path": "/kaggle/working/external_repos/IFCNN/Code/snapshots/IFCNN-MAX.pth",
+    "size_bytes": 337094,
+    "git_blob_sha1": "93c6324ba2c63ffc01561d7311aef52578b1e3ef",
+    "sha256": "6022b44c88a2f0367ba9b08fcdf0d663745d9a966fca0ee1f41867797b6ff53f",
+    "verified": true
+  },
+  {
+    "method": "SwinFusion_Med",
+    "path": "/kaggle/working/external_repos/SwinFusion/Model/Medical_Fusion-CT-MRI/Medical_Fusion/models/10000_E.pth",
+    "size_bytes": 55310401,
+    "git_blob_sha1": "aebccd35a8728387fd957120d65bbfa15608455f",
+    "sha256": "51c32068e86401ab60c07d78163cc8c8030911217e8cd8511856162f49483d4a",
+    "verified": true
+  },
+  {
+    "method": "CDDFuse_MIF",
+    "path": "/kaggle/working/external_repos/MMIF-CDDFuse/models/CDDFuse_MIF.pth",
+    "size_bytes": 4824735,
+    "git_blob_sha1": "072e39abce5979c0568ee510713c123c28160f12",
+    "sha256": "83c839a202c5332e1293beb5d45f2232880f6a7abe8795640829ec6ba0565994",
+    "verified": true
+  },
+  {
+    "method": "EMMA",
+    "path": "/kaggle/working/external_repos/MMIF-EMMA/model/EMMA.pth",
+    "size_bytes": 6187700,
+    "git_blob_sha1": "46f382475767323b83f3f7f52dc2bed0ac6b7476",
+    "sha256": "04e8f2cbc5cab7ae7c5c84303109b7c8ac3bf031d861a6b2d4819eee7ed94e1f",
+    "verified": true
+  }
+]

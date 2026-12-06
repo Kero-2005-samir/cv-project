@@ -1,0 +1,393 @@
+{
+  "phase": "Phase 2 External Validation",
+  "locked_timestamp": "2026-12-01 14:14:44",
+  "seed_base": 20261201,
+  "bootstrap_seed": 771,
+  "frozen_model_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "selected_variant": "A5_B2_GF_Ridge",
+  "transfer_mapping": {
+    "ixi": "brats",
+    "ct_mri": "harvard"
+  },
+  "methods": [
+    "Patel_original",
+    "GFF_original",
+    "A1_LV_Raw",
+    "A4_B2_GF_Gated",
+    "A5_B2_GF_Ridge"
+  ],
+  "metrics": [
+    "qabf",
+    "nmi",
+    "ssim",
+    "ms_ssim",
+    "vif",
+    "fmi_grad",
+    "sf",
+    "entropy"
+  ],
+  "qc_rules": {
+    "target_subjects_min": 30,
+    "ixi_min_brain_dice": 0.75,
+    "ct_mri_min_head_dice": 0.7,
+    "slice_fractions": [
+      0.35,
+      0.5,
+      0.65
+    ],
+    "target_shape": [
+      256,
+      256
+    ]
+  },
+  "conditions": {
+    "ixi": [
+      {
+        "name": "clean",
+        "group": "clean",
+        "modA": [
+          "clean",
+          0.0
+        ],
+        "modB": [
+          "clean",
+          0.0
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_2pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.02
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_5pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.05
+        ],
+        "modB": [
+          "rician",
+          0.05
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_10pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.1
+        ],
+        "modB": [
+          "rician",
+          0.1
+        ],
+        "noisier": null
+      },
+      {
+        "name": "asym_rician_10_2",
+        "group": "prev_asymmetric",
+        "modA": [
+          "rician",
+          0.1
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "asym_rician_2_10",
+        "group": "prev_asymmetric",
+        "modA": [
+          "rician",
+          0.02
+        ],
+        "modB": [
+          "rician",
+          0.1
+        ],
+        "noisier": "B"
+      },
+      {
+        "name": "both_gaussian_4pct",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.04
+        ],
+        "modB": [
+          "gaussian",
+          0.04
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_gaussian_8pct",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.08
+        ],
+        "modB": [
+          "gaussian",
+          0.08
+        ],
+        "noisier": null
+      },
+      {
+        "name": "asym_gaussian_10_2",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.1
+        ],
+        "modB": [
+          "gaussian",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "both_rician_3pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.03
+        ],
+        "modB": [
+          "rician",
+          0.03
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_7pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.07
+        ],
+        "modB": [
+          "rician",
+          0.07
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_15pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.15
+        ],
+        "modB": [
+          "rician",
+          0.15
+        ],
+        "noisier": null
+      }
+    ],
+    "ct_mri": [
+      {
+        "name": "clean",
+        "group": "clean",
+        "modA": [
+          "clean",
+          0.0
+        ],
+        "modB": [
+          "clean",
+          0.0
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_2pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.02
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_5pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.05
+        ],
+        "modB": [
+          "rician",
+          0.05
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_10pct",
+        "group": "prev_symmetric",
+        "modA": [
+          "rician",
+          0.1
+        ],
+        "modB": [
+          "rician",
+          0.1
+        ],
+        "noisier": null
+      },
+      {
+        "name": "asym_rician_10_2",
+        "group": "prev_asymmetric",
+        "modA": [
+          "rician",
+          0.1
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "asym_rician_2_10",
+        "group": "prev_asymmetric",
+        "modA": [
+          "rician",
+          0.02
+        ],
+        "modB": [
+          "rician",
+          0.1
+        ],
+        "noisier": "B"
+      },
+      {
+        "name": "both_gaussian_4pct",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.04
+        ],
+        "modB": [
+          "gaussian",
+          0.04
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_gaussian_8pct",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.08
+        ],
+        "modB": [
+          "gaussian",
+          0.08
+        ],
+        "noisier": null
+      },
+      {
+        "name": "asym_gaussian_10_2",
+        "group": "unseen_gaussian",
+        "modA": [
+          "gaussian",
+          0.1
+        ],
+        "modB": [
+          "gaussian",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "both_rician_3pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.03
+        ],
+        "modB": [
+          "rician",
+          0.03
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_7pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.07
+        ],
+        "modB": [
+          "rician",
+          0.07
+        ],
+        "noisier": null
+      },
+      {
+        "name": "both_rician_15pct",
+        "group": "unseen_rician",
+        "modA": [
+          "rician",
+          0.15
+        ],
+        "modB": [
+          "rician",
+          0.15
+        ],
+        "noisier": null
+      },
+      {
+        "name": "ct_lowdose_mri_2pct",
+        "group": "ct_physics_noise",
+        "modA": [
+          "ct_compound",
+          {
+            "I0": 250.0,
+            "sigma_e": 0.015
+          }
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": "A"
+      },
+      {
+        "name": "ct_ultralow_mri_2pct",
+        "group": "ct_physics_noise",
+        "modA": [
+          "ct_compound",
+          {
+            "I0": 80.0,
+            "sigma_e": 0.025
+          }
+        ],
+        "modB": [
+          "rician",
+          0.02
+        ],
+        "noisier": "A"
+      }
+    ]
+  }
+}

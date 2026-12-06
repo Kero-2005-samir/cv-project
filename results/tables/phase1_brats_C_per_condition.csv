@@ -1,0 +1,85 @@
+method,condition,qabf,nmi
+Patel_tuned_fixed (ref),clean,0.515822,0.56889
+Patel_tuned_fixed (ref),both_2pct,0.464281,0.38278
+Patel_tuned_fixed (ref),both_5pct,0.375988,0.287387
+Patel_tuned_fixed (ref),both_10pct,0.272204,0.17289
+Patel_tuned_fixed (ref),T1_high,0.333602,0.27568
+Patel_tuned_fixed (ref),T2_high,0.332674,0.273588
+GF-Ridge (paper ref),clean,0.51556,0.56719
+GF-Ridge (paper ref),both_2pct,0.483031,0.479221
+GF-Ridge (paper ref),both_5pct,0.409422,0.39059
+GF-Ridge (paper ref),both_10pct,0.287577,0.313368
+GF-Ridge (paper ref),T1_high,0.465653,0.430252
+GF-Ridge (paper ref),T2_high,0.389843,0.389723
+Gaussian(s=1.0)+Patel,clean,0.363694,0.519712
+Gaussian(s=1.0)+Patel,both_2pct,0.345975,0.49719
+Gaussian(s=1.0)+Patel,both_5pct,0.306309,0.410064
+Gaussian(s=1.0)+Patel,both_10pct,0.242553,0.347572
+Gaussian(s=1.0)+Patel,T1_high,0.308573,0.414289
+Gaussian(s=1.0)+Patel,T2_high,0.280463,0.395606
+Gaussian_gated(s=1.0)+Patel,clean,0.515822,0.56889
+Gaussian_gated(s=1.0)+Patel,both_2pct,0.367631,0.457589
+Gaussian_gated(s=1.0)+Patel,both_5pct,0.306309,0.410064
+Gaussian_gated(s=1.0)+Patel,both_10pct,0.242553,0.347572
+Gaussian_gated(s=1.0)+Patel,T1_high,0.329474,0.410652
+Gaussian_gated(s=1.0)+Patel,T2_high,0.303523,0.387579
+Median(3x3)+Patel,clean,0.439156,0.542137
+Median(3x3)+Patel,both_2pct,0.418386,0.457879
+Median(3x3)+Patel,both_5pct,0.368151,0.372499
+Median(3x3)+Patel,both_10pct,0.286308,0.304365
+Median(3x3)+Patel,T1_high,0.368336,0.375214
+Median(3x3)+Patel,T2_high,0.348853,0.359126
+Median_gated(3x3)+Patel,clean,0.515822,0.56889
+Median_gated(3x3)+Patel,both_2pct,0.422573,0.433351
+Median_gated(3x3)+Patel,both_5pct,0.368151,0.372499
+Median_gated(3x3)+Patel,both_10pct,0.286308,0.304365
+Median_gated(3x3)+Patel,T1_high,0.377241,0.374685
+Median_gated(3x3)+Patel,T2_high,0.355153,0.357033
+"Bilateral(r=4,sr=0.1)+Patel",clean,0.449267,0.536249
+"Bilateral(r=4,sr=0.1)+Patel",both_2pct,0.438878,0.520672
+"Bilateral(r=4,sr=0.1)+Patel",both_5pct,0.395405,0.423375
+"Bilateral(r=4,sr=0.1)+Patel",both_10pct,0.293739,0.273083
+"Bilateral(r=4,sr=0.1)+Patel",T1_high,0.350834,0.334904
+"Bilateral(r=4,sr=0.1)+Patel",T2_high,0.359794,0.335239
+Bilateral_gated+Patel,clean,0.515822,0.56889
+Bilateral_gated+Patel,both_2pct,0.437965,0.474004
+Bilateral_gated+Patel,both_5pct,0.395405,0.423375
+Bilateral_gated+Patel,both_10pct,0.293739,0.273083
+Bilateral_gated+Patel,T1_high,0.355455,0.334881
+Bilateral_gated+Patel,T2_high,0.358726,0.33407
+NLM(h=0.03)+Patel,clean,0.494376,0.549508
+NLM(h=0.03)+Patel,both_2pct,0.478645,0.520005
+NLM(h=0.03)+Patel,both_5pct,0.381909,0.374698
+NLM(h=0.03)+Patel,both_10pct,0.273374,0.176562
+NLM(h=0.03)+Patel,T1_high,0.334429,0.27783
+NLM(h=0.03)+Patel,T2_high,0.335578,0.274615
+NLM_blind_gated+Patel,clean,0.515822,0.56889
+NLM_blind_gated+Patel,both_2pct,0.464525,0.382893
+NLM_blind_gated+Patel,both_5pct,0.385896,0.384442
+NLM_blind_gated+Patel,both_10pct,0.312562,0.38052
+NLM_blind_gated+Patel,T1_high,0.447331,0.367754
+NLM_blind_gated+Patel,T2_high,0.360344,0.345551
+BM3D_blind+Patel,clean,0.515821,0.568731
+BM3D_blind+Patel,both_2pct,0.47856,0.509838
+BM3D_blind+Patel,both_5pct,0.41663,0.430915
+BM3D_blind+Patel,both_10pct,0.334612,0.40757
+BM3D_blind+Patel,T1_high,0.44347,0.492401
+BM3D_blind+Patel,T2_high,0.384588,0.460191
+BM3D_blind_gated+Patel,clean,0.515822,0.56889
+BM3D_blind_gated+Patel,both_2pct,0.464534,0.382916
+BM3D_blind_gated+Patel,both_5pct,0.384493,0.339827
+BM3D_blind_gated+Patel,both_10pct,0.307911,0.354808
+BM3D_blind_gated+Patel,T1_high,0.384934,0.336524
+BM3D_blind_gated+Patel,T2_high,0.360103,0.325721
+GFF_original (Li 2013),clean,0.642179,0.498847
+GFF_original (Li 2013),both_2pct,0.580791,0.380751
+GFF_original (Li 2013),both_5pct,0.473982,0.306612
+GFF_original (Li 2013),both_10pct,0.359913,0.253967
+GFF_original (Li 2013),T1_high,0.369121,0.259707
+GFF_original (Li 2013),T2_high,0.296748,0.205689
+GFF_fixed_eps(dev=0.0001),clean,0.523163,0.506442
+GFF_fixed_eps(dev=0.0001),both_2pct,0.475236,0.381448
+GFF_fixed_eps(dev=0.0001),both_5pct,0.399022,0.287738
+GFF_fixed_eps(dev=0.0001),both_10pct,0.313489,0.229291
+GFF_fixed_eps(dev=0.0001),T1_high,0.364609,0.25862
+GFF_fixed_eps(dev=0.0001),T2_high,0.344021,0.207811

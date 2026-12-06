@@ -1,0 +1,19 @@
+stage,dataset,dataset_label,from_method,to_method,delta_qabf,delta_ssim
+A0->A1 (Base LV),brats_confirmatory,BraTS Test (n=16),Patel_original,A1_LV_Raw,0.06928549863005729,-0.0317394411519952
+A0->A1 (Base LV),ixi,IXI MRI (n=35),Patel_original,A1_LV_Raw,0.10363979608188867,-0.023492376968074907
+A0->A1 (Base LV),ct_mri,CT-MRI (n=35),Patel_original,A1_LV_Raw,0.2263740672960462,-0.023537620383870694
+A1->A2 (Noise corr.),brats_confirmatory,BraTS Test (n=16),A1_LV_Raw,A2_B2_Raw,-9.484520283320474e-05,0.002649098391817095
+A1->A2 (Noise corr.),ixi,IXI MRI (n=35),A1_LV_Raw,A2_B2_Raw,-0.002926840711101497,0.004442105854363609
+A1->A2 (Noise corr.),ct_mri,CT-MRI (n=35),A1_LV_Raw,A2_B2_Raw,0.0006037300121706224,0.009366094513488299
+A2->A4 (Gated GF),brats_confirmatory,BraTS Test (n=16),A2_B2_Raw,A4_B2_GF_Gated,0.07900104698043636,0.022887392006881085
+A2->A4 (Gated GF),ixi,IXI MRI (n=35),A2_B2_Raw,A4_B2_GF_Gated,0.07826014480894333,0.06001898810867248
+A2->A4 (Gated GF),ct_mri,CT-MRI (n=35),A2_B2_Raw,A4_B2_GF_Gated,0.0726355691524358,0.0997469607430001
+Hard->Soft Base (S2),brats_confirmatory,BraTS Test (n=16),A4_B2_GF_Gated,A4_Soft_oldGate,-0.029436828242838442,0.026605280638274886
+Hard->Soft Base (S2),ixi,IXI MRI (n=35),A4_B2_GF_Gated,A4_Soft_oldGate,-0.010710540227238496,0.024573640118238205
+Hard->Soft Base (S2),ct_mri,CT-MRI (n=35),A4_B2_GF_Gated,A4_Soft_oldGate,-0.03466136776526785,0.04271738367064548
+OldGate->N2 (q=25%),brats_confirmatory,BraTS Test (n=16),A4_Soft_oldGate,A4_Soft_NewGate,0.00654527160841567,0.0004639644201381299
+OldGate->N2 (q=25%),ixi,IXI MRI (n=35),A4_Soft_oldGate,A4_Soft_NewGate,0.010874470431777805,0.0016713807121903068
+OldGate->N2 (q=25%),ct_mri,CT-MRI (n=35),A4_Soft_oldGate,A4_Soft_NewGate,0.000979662392839864,-0.006379120496753876
+A4->A5 (Ridge abl.),brats_confirmatory,BraTS Test (n=16),A4_Soft_NewGate,A5_Soft_NewGate,0.005590346906503951,-0.0005856754043649937
+A4->A5 (Ridge abl.),ixi,IXI MRI (n=35),A4_Soft_NewGate,A5_Soft_NewGate,-0.007408949713243129,-0.010207434025063689
+A4->A5 (Ridge abl.),ct_mri,CT-MRI (n=35),A4_Soft_NewGate,A5_Soft_NewGate,-0.0010898804998679124,0.009851855666805687

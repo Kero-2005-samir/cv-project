@@ -1,0 +1,108 @@
+{
+  "warmups": 20,
+  "repeats": 120,
+  "datasets": {
+    "harvard": {
+      "shape": "256x256",
+      "sample_case": "TEST_01",
+      "end_to_end": {
+        "Patel_IFS_fixed": {
+          "mean_ms": 12.881,
+          "std_ms": 2.1,
+          "median_ms": 11.924,
+          "p10_ms": 11.537,
+          "p90_ms": 15.264,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "GFF_original": {
+          "mean_ms": 47.57,
+          "std_ms": 6.606,
+          "median_ms": 48.289,
+          "p10_ms": 38.838,
+          "p90_ms": 55.664,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "New_Candidate": {
+          "mean_ms": 21.862,
+          "std_ms": 3.511,
+          "median_ms": 22.487,
+          "p10_ms": 16.993,
+          "p90_ms": 26.067,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "Denoised(bilat_sr0.06)+New_Candidate": {
+          "mean_ms": 145.567,
+          "std_ms": 30.044,
+          "median_ms": 144.317,
+          "p10_ms": 113.125,
+          "p90_ms": 170.674,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "Denoiser_Only(bilat_sr0.06_2imgs)": {
+          "mean_ms": 89.939,
+          "std_ms": 16.604,
+          "median_ms": 89.379,
+          "p10_ms": 69.018,
+          "p90_ms": 109.424,
+          "warmups": 20,
+          "repeats": 120
+        }
+      }
+    },
+    "brats": {
+      "shape": "240x240",
+      "sample_case": "BRATS_206",
+      "end_to_end": {
+        "Patel_IFS_fixed": {
+          "mean_ms": 10.084,
+          "std_ms": 2.603,
+          "median_ms": 9.601,
+          "p10_ms": 7.219,
+          "p90_ms": 13.039,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "GFF_original": {
+          "mean_ms": 31.562,
+          "std_ms": 5.652,
+          "median_ms": 31.388,
+          "p10_ms": 24.472,
+          "p90_ms": 38.256,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "New_Candidate": {
+          "mean_ms": 14.261,
+          "std_ms": 3.202,
+          "median_ms": 13.647,
+          "p10_ms": 10.612,
+          "p90_ms": 19.075,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "Denoised(bilat_sr0.06)+New_Candidate": {
+          "mean_ms": 138.694,
+          "std_ms": 50.27,
+          "median_ms": 132.814,
+          "p10_ms": 73.689,
+          "p90_ms": 205.055,
+          "warmups": 20,
+          "repeats": 120
+        },
+        "Denoiser_Only(bilat_sr0.06_2imgs)": {
+          "mean_ms": 109.449,
+          "std_ms": 40.661,
+          "median_ms": 102.077,
+          "p10_ms": 70.053,
+          "p90_ms": 149.213,
+          "warmups": 20,
+          "repeats": 120
+        }
+      }
+    }
+  }
+}

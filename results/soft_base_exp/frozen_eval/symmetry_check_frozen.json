@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "frozen_sha256": "a04c6a3ff838808e9afe46bdf8cf1ab88c7526935041466fbd6a4de8686d146a",
+  "tolerance": 1e-06,
+  "n_configs": 3,
+  "n_test_pairs": 7,
+  "max_overall_fused_asymmetry": 4.440892098500626e-16,
+  "max_overall_weight_err": 3.3306690738754696e-16,
+  "per_config": [
+    {
+      "config": "Hard_WTA",
+      "max_fused_asymmetry": 0.0,
+      "max_weight_complementarity_err": 0.0,
+      "passed": true
+    },
+    {
+      "config": "S2_r2_eps1e-3",
+      "max_fused_asymmetry": 4.440892098500626e-16,
+      "max_weight_complementarity_err": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "config": "S2_r2_eps1e-3",
+      "max_fused_asymmetry": 4.440892098500626e-16,
+      "max_weight_complementarity_err": 3.3306690738754696e-16,
+      "passed": true
+    }
+  ]
+}

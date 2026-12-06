@@ -1,0 +1,4 @@
+base_selector,pct_dev_labels_gt4,pct_dev_labels_at8,pct_active_test_pred_gt4,max_test_pred_kappa,dev_cv_qabf_clip4,dev_cv_qabf_clip8,test_qabf_coarse_0to4,test_qabf_ext_clip4,test_qabf_ext_clip8,delta_clip8_minus_clip4,ci_8v4_lo,ci_8v4_hi,delta_ext8_minus_coarse4,ci_8vc_lo,ci_8vc_hi,test_nmi_ext_clip4,test_nmi_ext_clip8
+gff_saliency_weighted,35.1,17.6,26.5,6.598,0.408436,0.408419,0.414699,0.410325,0.409958,-0.000366,-0.000741,1e-05,-0.004741,-0.006262,-0.003223,0.378947,0.379426
+ifs_alpha0,37.8,26.8,49.9,7.495,0.427402,0.429926,0.425181,0.425009,0.426285,0.001276,0.000508,0.002133,0.001104,-0.000464,0.002739,0.427986,0.43301
+local_variance,59.5,18.6,85.4,7.76,0.521988,0.522877,0.526008,0.526969,0.526948,-2.2e-05,-0.00079,0.000705,0.000939,0.000223,0.001714,0.387208,0.390781

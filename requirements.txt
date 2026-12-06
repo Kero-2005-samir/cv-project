@@ -1,0 +1,25 @@
+# ==============================================================================
+# Core CPU Scientific, Statistical & Analysis Dependencies (Phases 1-4C)
+# Required for frozen GF-Ridge inference, paired statistics, tables, figures,
+# unit/parity tests, and Phase 4A/4B/4C verification.
+# ==============================================================================
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+pillow>=10.0.0
+nibabel>=5.0.0
+
+# ==============================================================================
+# Optional 3D Rigid Registration Refinement (Phase 2 Data Acquisition)
+# Required only when re-running raw 3D Euler Mattes-MI volume registration.
+# ==============================================================================
+# SimpleITK>=2.3.0
+
+# ==============================================================================
+# Optional Deep Learning Comparator Inference (Phase 3B - CUDA GPU Recommended)
+# Separated from core CPU requirements so CPU-only reproducibility audits install
+# cleanly without CUDA wheels. Install via:
+#   pip install -r requirements.txt -r requirements-gpu.txt
+# ==============================================================================
