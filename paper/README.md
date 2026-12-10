@@ -4,8 +4,6 @@ This directory holds the synchronized, audited **Noise-Aware Soft Guided Fusion 
 
 ## Main Manuscript Files
 - [`NA-SGF_Final_Manuscript.tex`](NA-SGF_Final_Manuscript.tex) & [`references.bib`](references.bib) — Complete Q1 Elsevier (`elsarticle`) manuscript and verified 35-entry bibliography.
-- [`NA-SGF_Final_Manuscript.pdf`](NA-SGF_Final_Manuscript.pdf) — Compiled vector manuscript PDF.
-- [`NA-SGF_Final_Manuscript.docx`](NA-SGF_Final_Manuscript.docx) — Synchronized editable Microsoft Word manuscript aligned with the final tables, prose, and fixed citations.
 
 ## Figures & Full Reproducibility Assets (`figures/`)
 - [`figures/editable_word/`](figures/editable_word/): Five separate natively-editable Microsoft Word `.docx` figures (`Fig1_NA_SGF_Architecture.docx`–`Fig5_Qualitative_Comparison.docx`).
